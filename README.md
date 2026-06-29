@@ -5,13 +5,14 @@
 
 ### RUN TEENSY, MOTOR LOCKING , RVIZ for Scan Merger 
 		cd ~/amr_control/amr_ws
-colcon build --packages-select ros2_laser_scan_merger
+""" colcon build --packages-select ros2_laser_scan_merger
 sudo chmod a+rw /dev/ttyACM0
 sudo chmod 777 /dev/ttyUSB0
 sudo chmod 777 /dev/ttyUSB1
 cd ~/amr_control
 source install/setup.bash
 ros2 launch amr_launch.py
+"""
 
 ### TELEOP KEYBOARD 
 ros2 run teleop_twist_keyboard teleop_twist_keyboard --ros-args -r cmd_vel:=/cmd_vel_raw -p speed:=0.15 -p turn:=0.15
