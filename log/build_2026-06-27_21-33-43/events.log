@@ -1,0 +1,549 @@
+[0.000000] (-) TimerEvent: {}
+[0.000386] (-) JobUnselected: {'identifier': 'amr'}
+[0.000552] (-) JobUnselected: {'identifier': 'amr_bringup'}
+[0.000626] (-) JobUnselected: {'identifier': 'amr_description'}
+[0.000695] (-) JobUnselected: {'identifier': 'amr_hardware'}
+[0.000748] (-) JobUnselected: {'identifier': 'amr_msgs'}
+[0.000795] (-) JobUnselected: {'identifier': 'amr_odom'}
+[0.000839] (-) JobUnselected: {'identifier': 'amr_robot'}
+[0.000888] (-) JobUnselected: {'identifier': 'ydlidar_ros2_driver'}
+[0.000938] (ros2_laser_scan_merger) JobQueued: {'identifier': 'ros2_laser_scan_merger', 'dependencies': OrderedDict()}
+[0.000993] (ros2_laser_scan_merger) JobStarted: {'identifier': 'ros2_laser_scan_merger'}
+[0.010204] (ros2_laser_scan_merger) JobProgress: {'identifier': 'ros2_laser_scan_merger', 'progress': 'cmake'}
+[0.010864] (ros2_laser_scan_merger) Command: {'cmd': ['/usr/bin/cmake', '/home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger', '-DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/install/ros2_laser_scan_merger'], 'cwd': '/home/rein/amr_control/build/ros2_laser_scan_merger', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/rein/microros_ws/install/micro_ros_agent/lib:/home/rein/microros_ws/install/micro_ros_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein/amr_control/amr_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '4606'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/rein/amr_control/amr_ws/install:/home/rein/microros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1579,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1579'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/63189c8d_a545_43d8_8b7c_d6b688a2bc24'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.ZDYER3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.119'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver:/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger:/home/rein/amr_control/amr_ws/install/amr_odom:/home/rein/amr_control/amr_ws/install/amr_navigation:/home/rein/amr_control/amr_ws/install/amr_msgs:/home/rein/amr_control/amr_ws/install/amr_hardware:/home/rein/amr_control/amr_ws/install/amr_description:/home/rein/amr_control/amr_ws/install/amr_bringup:/home/rein/microros_ws/install/micro_ros_setup:/home/rein/microros_ws/install/micro_ros_agent:/home/rein/microros_ws/install/micro_ros_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/build/ros2_laser_scan_merger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/rein/amr_control/amr_ws/install/amr_odom/lib/python3.10/site-packages:/home/rein/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver:/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger:/home/rein/amr_control/amr_ws/install/amr_navigation:/home/rein/amr_control/amr_ws/install/amr_msgs:/home/rein/amr_control/amr_ws/install/amr_hardware:/home/rein/amr_control/amr_ws/install/amr_description:/home/rein/amr_control/amr_ws/install/amr_bringup:/home/rein/microros_ws/install/micro_ros_setup:/home/rein/microros_ws/install/micro_ros_agent:/home/rein/microros_ws/install/micro_ros_msgs:/home/rein/amr_control/amr_ws/install/amr_odom:/opt/ros/humble')]), 'shell': False}
+[0.099312] (-) TimerEvent: {}
+[0.199829] (-) TimerEvent: {}
+[0.300278] (-) TimerEvent: {}
+[0.400794] (-) TimerEvent: {}
+[0.501224] (-) TimerEvent: {}
+[0.601730] (-) TimerEvent: {}
+[0.702276] (-) TimerEvent: {}
+[0.802764] (-) TimerEvent: {}
+[0.903154] (-) TimerEvent: {}
+[1.003631] (-) TimerEvent: {}
+[1.104078] (-) TimerEvent: {}
+[1.204842] (-) TimerEvent: {}
+[1.305452] (-) TimerEvent: {}
+[1.406187] (-) TimerEvent: {}
+[1.506841] (-) TimerEvent: {}
+[1.607400] (-) TimerEvent: {}
+[1.708240] (-) TimerEvent: {}
+[1.808832] (-) TimerEvent: {}
+[1.909287] (-) TimerEvent: {}
+[2.009981] (-) TimerEvent: {}
+[2.110484] (-) TimerEvent: {}
+[2.210937] (-) TimerEvent: {}
+[2.269053] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[2.311126] (-) TimerEvent: {}
+[2.411777] (-) TimerEvent: {}
+[2.512232] (-) TimerEvent: {}
+[2.612922] (-) TimerEvent: {}
+[2.713611] (-) TimerEvent: {}
+[2.814120] (-) TimerEvent: {}
+[2.914984] (-) TimerEvent: {}
+[3.015606] (-) TimerEvent: {}
+[3.116374] (-) TimerEvent: {}
+[3.207919] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[3.216507] (-) TimerEvent: {}
+[3.317115] (-) TimerEvent: {}
+[3.348251] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[3.417282] (-) TimerEvent: {}
+[3.517730] (-) TimerEvent: {}
+[3.564004] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.580676] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.581698] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.589796] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.598120] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.618008] (-) TimerEvent: {}
+[3.718437] (-) TimerEvent: {}
+[3.737515] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.757596] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.758258] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.759370] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.819092] (-) TimerEvent: {}
+[3.919732] (-) TimerEvent: {}
+[4.020307] (-) TimerEvent: {}
+[4.120997] (-) TimerEvent: {}
+[4.132551] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[4.221170] (-) TimerEvent: {}
+[4.321630] (-) TimerEvent: {}
+[4.422030] (-) TimerEvent: {}
+[4.522519] (-) TimerEvent: {}
+[4.559328] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[4.622690] (-) TimerEvent: {}
+[4.723004] (-) TimerEvent: {}
+[4.823730] (-) TimerEvent: {}
+[4.924367] (-) TimerEvent: {}
+[5.025013] (-) TimerEvent: {}
+[5.125582] (-) TimerEvent: {}
+[5.126133] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[5.225854] (-) TimerEvent: {}
+[5.326484] (-) TimerEvent: {}
+[5.427267] (-) TimerEvent: {}
+[5.528112] (-) TimerEvent: {}
+[5.560706] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[5.581519] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[5.605749] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[5.628253] (-) TimerEvent: {}
+[5.682974] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.728459] (-) TimerEvent: {}
+[5.796344] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[5.828808] (-) TimerEvent: {}
+[5.929607] (-) TimerEvent: {}
+[6.030215] (-) TimerEvent: {}
+[6.130839] (-) TimerEvent: {}
+[6.212232] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[6.231307] (-) TimerEvent: {}
+[6.239187] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[6.331664] (-) TimerEvent: {}
+[6.432384] (-) TimerEvent: {}
+[6.533343] (-) TimerEvent: {}
+[6.634087] (-) TimerEvent: {}
+[6.734887] (-) TimerEvent: {}
+[6.835469] (-) TimerEvent: {}
+[6.936227] (-) TimerEvent: {}
+[7.036936] (-) TimerEvent: {}
+[7.137864] (-) TimerEvent: {}
+[7.234902] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[7.237984] (-) TimerEvent: {}
+[7.338490] (-) TimerEvent: {}
+[7.362982] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[7.418179] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[7.438613] (-) TimerEvent: {}
+[7.539157] (-) TimerEvent: {}
+[7.541125] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[7.639627] (-) TimerEvent: {}
+[7.740606] (-) TimerEvent: {}
+[7.841220] (-) TimerEvent: {}
+[7.859470] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[7.860196] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[7.941708] (-) TimerEvent: {}
+[8.017733] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[8.019906] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[8.041864] (-) TimerEvent: {}
+[8.142397] (-) TimerEvent: {}
+[8.245084] (-) TimerEvent: {}
+[8.345731] (-) TimerEvent: {}
+[8.446530] (-) TimerEvent: {}
+[8.542564] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[8.546669] (-) TimerEvent: {}
+[8.647053] (-) TimerEvent: {}
+[8.728785] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)\n'}
+[8.747587] (-) TimerEvent: {}
+[8.848211] (-) TimerEvent: {}
+[8.949003] (-) TimerEvent: {}
+[8.981094] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Checking for module 'eigen3'\n"}
+[9.049153] (-) TimerEvent: {}
+[9.075708] (ros2_laser_scan_merger) StdoutLine: {'line': b'--   Found eigen3, version 3.4.0\n'}
+[9.149326] (-) TimerEvent: {}
+[9.248573] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") \n'}
+[9.248881] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[9.249442] (-) TimerEvent: {}
+[9.350085] (-) TimerEvent: {}
+[9.451027] (-) TimerEvent: {}
+[9.551598] (-) TimerEvent: {}
+[9.652227] (-) TimerEvent: {}
+[9.752739] (-) TimerEvent: {}
+[9.837835] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Checking for module 'flann'\n"}
+[9.853100] (-) TimerEvent: {}
+[9.918375] (ros2_laser_scan_merger) StdoutLine: {'line': b'--   Found flann, version 1.9.1\n'}
+[9.953272] (-) TimerEvent: {}
+[10.053886] (-) TimerEvent: {}
+[10.124120] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  \n'}
+[10.124458] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)\n'}
+[10.154022] (-) TimerEvent: {}
+[10.254448] (-) TimerEvent: {}
+[10.354898] (-) TimerEvent: {}
+[10.455340] (-) TimerEvent: {}
+[10.555806] (-) TimerEvent: {}
+[10.656465] (-) TimerEvent: {}
+[10.756975] (-) TimerEvent: {}
+[10.857465] (-) TimerEvent: {}
+[10.957837] (-) TimerEvent: {}
+[11.058355] (-) TimerEvent: {}
+[11.158833] (-) TimerEvent: {}
+[11.259331] (-) TimerEvent: {}
+[11.359794] (-) TimerEvent: {}
+[11.460613] (-) TimerEvent: {}
+[11.561212] (-) TimerEvent: {}
+[11.661933] (-) TimerEvent: {}
+[11.762390] (-) TimerEvent: {}
+[11.862847] (-) TimerEvent: {}
+[11.963278] (-) TimerEvent: {}
+[12.063735] (-) TimerEvent: {}
+[12.164137] (-) TimerEvent: {}
+[12.264549] (-) TimerEvent: {}
+[12.364987] (-) TimerEvent: {}
+[12.465442] (-) TimerEvent: {}
+[12.565873] (-) TimerEvent: {}
+[12.666283] (-) TimerEvent: {}
+[12.766685] (-) TimerEvent: {}
+[12.867179] (-) TimerEvent: {}
+[12.967844] (-) TimerEvent: {}
+[13.068603] (-) TimerEvent: {}
+[13.169271] (-) TimerEvent: {}
+[13.269709] (-) TimerEvent: {}
+[13.370067] (-) TimerEvent: {}
+[13.470455] (-) TimerEvent: {}
+[13.571093] (-) TimerEvent: {}
+[13.671854] (-) TimerEvent: {}
+[13.772648] (-) TimerEvent: {}
+[13.873140] (-) TimerEvent: {}
+[13.973643] (-) TimerEvent: {}
+[14.074126] (-) TimerEvent: {}
+[14.174517] (-) TimerEvent: {}
+[14.274779] (-) TimerEvent: {}
+[14.375078] (-) TimerEvent: {}
+[14.475506] (-) TimerEvent: {}
+[14.575946] (-) TimerEvent: {}
+[14.676392] (-) TimerEvent: {}
+[14.776936] (-) TimerEvent: {}
+[14.877386] (-) TimerEvent: {}
+[14.977913] (-) TimerEvent: {}
+[15.078339] (-) TimerEvent: {}
+[15.083976] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Checking for module 'libusb-1.0'\n"}
+[15.165306] (ros2_laser_scan_merger) StdoutLine: {'line': b'--   Found libusb-1.0, version 1.0.25\n'}
+[15.178522] (-) TimerEvent: {}
+[15.278929] (-) TimerEvent: {}
+[15.286218] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  \n'}
+[15.289321] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[15.379100] (-) TimerEvent: {}
+[15.473765] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[15.479241] (-) TimerEvent: {}
+[15.579640] (-) TimerEvent: {}
+[15.644854] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[15.652506] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[15.659883] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[15.679779] (-) TimerEvent: {}
+[15.780106] (-) TimerEvent: {}
+[15.826915] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[15.880276] (-) TimerEvent: {}
+[15.980722] (-) TimerEvent: {}
+[15.983673] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[16.080885] (-) TimerEvent: {}
+[16.132341] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  \n'}
+[16.161079] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  \n'}
+[16.161622] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  \n'}
+[16.162290] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  \n'}
+[16.163001] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  \n'}
+[16.163688] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  \n'}
+[16.164061] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_2D: /usr/include/pcl-1.12  \n'}
+[16.164444] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_GEOMETRY: /usr/include/pcl-1.12  \n'}
+[16.164940] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  \n'}
+[16.165722] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  \n'}
+[16.166634] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  \n'}
+[16.167302] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  \n'}
+[16.168074] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  \n'}
+[16.168831] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  \n'}
+[16.169563] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  \n'}
+[16.170311] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  \n'}
+[16.171062] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  \n'}
+[16.171735] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  \n'}
+[16.172534] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  \n'}
+[16.173270] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  \n'}
+[16.173950] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  \n'}
+[16.174244] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_MODELER: /usr/include/pcl-1.12  \n'}
+[16.174905] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  \n'}
+[16.175693] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  \n'}
+[16.176461] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  \n'}
+[16.181170] (-) TimerEvent: {}
+[16.226260] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.19 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[16.281299] (-) TimerEvent: {}
+[16.344615] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[16.348798] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[16.349162] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[16.381564] (-) TimerEvent: {}
+[16.482093] (-) TimerEvent: {}
+[16.582500] (-) TimerEvent: {}
+[16.682910] (-) TimerEvent: {}
+[16.783370] (-) TimerEvent: {}
+[16.883782] (-) TimerEvent: {}
+[16.984191] (-) TimerEvent: {}
+[17.003478] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system \n'}
+[17.003959] (ros2_laser_scan_merger) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:29 (find_package):\n'}
+[17.004153] (ros2_laser_scan_merger) StderrLine: {'line': b'  Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.\n'}
+[17.004260] (ros2_laser_scan_merger) StderrLine: {'line': b'  Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy\n'}
+[17.004358] (ros2_laser_scan_merger) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[17.004479] (ros2_laser_scan_merger) StderrLine: {'line': b'\n'}
+[17.004581] (ros2_laser_scan_merger) StderrLine: {'line': b'  CMake variable PCL_ROOT is set to:\n'}
+[17.004676] (ros2_laser_scan_merger) StderrLine: {'line': b'\n'}
+[17.004770] (ros2_laser_scan_merger) StderrLine: {'line': b'    /usr\n'}
+[17.004862] (ros2_laser_scan_merger) StderrLine: {'line': b'\n'}
+[17.004956] (ros2_laser_scan_merger) StderrLine: {'line': b'  For compatibility, CMake is ignoring the variable.\n'}
+[17.005050] (ros2_laser_scan_merger) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[17.005143] (ros2_laser_scan_merger) StderrLine: {'line': b'\x1b[0m\n'}
+[17.041098] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[17.084340] (-) TimerEvent: {}
+[17.184786] (-) TimerEvent: {}
+[17.285197] (-) TimerEvent: {}
+[17.385689] (-) TimerEvent: {}
+[17.486219] (-) TimerEvent: {}
+[17.493030] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[17.536101] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[17.536451] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger/include\n'}
+[17.536617] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[17.540723] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[17.540899] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[17.541761] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[17.543514] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[17.544745] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[17.556671] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[17.559886] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[17.563815] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[17.568825] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Configuring done\n'}
+[17.586352] (-) TimerEvent: {}
+[17.686695] (-) TimerEvent: {}
+[17.787171] (-) TimerEvent: {}
+[17.887688] (-) TimerEvent: {}
+[17.988125] (-) TimerEvent: {}
+[18.088532] (-) TimerEvent: {}
+[18.188973] (-) TimerEvent: {}
+[18.289371] (-) TimerEvent: {}
+[18.389820] (-) TimerEvent: {}
+[18.490239] (-) TimerEvent: {}
+[18.590699] (-) TimerEvent: {}
+[18.678142] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Generating done\n'}
+[18.690870] (-) TimerEvent: {}
+[18.709556] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Build files have been written to: /home/rein/amr_control/build/ros2_laser_scan_merger\n'}
+[18.738407] (ros2_laser_scan_merger) CommandEnded: {'returncode': 0}
+[18.739568] (ros2_laser_scan_merger) JobProgress: {'identifier': 'ros2_laser_scan_merger', 'progress': 'build'}
+[18.741251] (ros2_laser_scan_merger) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rein/amr_control/build/ros2_laser_scan_merger', '--', '-j16', '-l16'], 'cwd': '/home/rein/amr_control/build/ros2_laser_scan_merger', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/rein/microros_ws/install/micro_ros_agent/lib:/home/rein/microros_ws/install/micro_ros_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein/amr_control/amr_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '4606'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/rein/amr_control/amr_ws/install:/home/rein/microros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1579,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1579'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/63189c8d_a545_43d8_8b7c_d6b688a2bc24'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.ZDYER3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.119'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver:/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger:/home/rein/amr_control/amr_ws/install/amr_odom:/home/rein/amr_control/amr_ws/install/amr_navigation:/home/rein/amr_control/amr_ws/install/amr_msgs:/home/rein/amr_control/amr_ws/install/amr_hardware:/home/rein/amr_control/amr_ws/install/amr_description:/home/rein/amr_control/amr_ws/install/amr_bringup:/home/rein/microros_ws/install/micro_ros_setup:/home/rein/microros_ws/install/micro_ros_agent:/home/rein/microros_ws/install/micro_ros_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/build/ros2_laser_scan_merger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/rein/amr_control/amr_ws/install/amr_odom/lib/python3.10/site-packages:/home/rein/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver:/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger:/home/rein/amr_control/amr_ws/install/amr_navigation:/home/rein/amr_control/amr_ws/install/amr_msgs:/home/rein/amr_control/amr_ws/install/amr_hardware:/home/rein/amr_control/amr_ws/install/amr_description:/home/rein/amr_control/amr_ws/install/amr_bringup:/home/rein/microros_ws/install/micro_ros_setup:/home/rein/microros_ws/install/micro_ros_agent:/home/rein/microros_ws/install/micro_ros_msgs:/home/rein/amr_control/amr_ws/install/amr_odom:/opt/ros/humble')]), 'shell': False}
+[18.791002] (-) TimerEvent: {}
+[18.826123] (ros2_laser_scan_merger) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/ros2_laser_scan_merger.dir/src/main.cpp.o\x1b[0m\n'}
+[18.891208] (-) TimerEvent: {}
+[18.991651] (-) TimerEvent: {}
+[19.092074] (-) TimerEvent: {}
+[19.192518] (-) TimerEvent: {}
+[19.293121] (-) TimerEvent: {}
+[19.393580] (-) TimerEvent: {}
+[19.494314] (-) TimerEvent: {}
+[19.595290] (-) TimerEvent: {}
+[19.695786] (-) TimerEvent: {}
+[19.796570] (-) TimerEvent: {}
+[19.897040] (-) TimerEvent: {}
+[19.997680] (-) TimerEvent: {}
+[20.098131] (-) TimerEvent: {}
+[20.198713] (-) TimerEvent: {}
+[20.299369] (-) TimerEvent: {}
+[20.400295] (-) TimerEvent: {}
+[20.501020] (-) TimerEvent: {}
+[20.601515] (-) TimerEvent: {}
+[20.702036] (-) TimerEvent: {}
+[20.802493] (-) TimerEvent: {}
+[20.902922] (-) TimerEvent: {}
+[21.003397] (-) TimerEvent: {}
+[21.103870] (-) TimerEvent: {}
+[21.204314] (-) TimerEvent: {}
+[21.304787] (-) TimerEvent: {}
+[21.405224] (-) TimerEvent: {}
+[21.505657] (-) TimerEvent: {}
+[21.606025] (-) TimerEvent: {}
+[21.706619] (-) TimerEvent: {}
+[21.807200] (-) TimerEvent: {}
+[21.907644] (-) TimerEvent: {}
+[22.008069] (-) TimerEvent: {}
+[22.108479] (-) TimerEvent: {}
+[22.208919] (-) TimerEvent: {}
+[22.309671] (-) TimerEvent: {}
+[22.410591] (-) TimerEvent: {}
+[22.511468] (-) TimerEvent: {}
+[22.612131] (-) TimerEvent: {}
+[22.712559] (-) TimerEvent: {}
+[22.812913] (-) TimerEvent: {}
+[22.913321] (-) TimerEvent: {}
+[23.013703] (-) TimerEvent: {}
+[23.114041] (-) TimerEvent: {}
+[23.214490] (-) TimerEvent: {}
+[23.314918] (-) TimerEvent: {}
+[23.415586] (-) TimerEvent: {}
+[23.516233] (-) TimerEvent: {}
+[23.616684] (-) TimerEvent: {}
+[23.717307] (-) TimerEvent: {}
+[23.818115] (-) TimerEvent: {}
+[23.918747] (-) TimerEvent: {}
+[24.019378] (-) TimerEvent: {}
+[24.119910] (-) TimerEvent: {}
+[24.220460] (-) TimerEvent: {}
+[24.321088] (-) TimerEvent: {}
+[24.421825] (-) TimerEvent: {}
+[24.522455] (-) TimerEvent: {}
+[24.622884] (-) TimerEvent: {}
+[24.723533] (-) TimerEvent: {}
+[24.823971] (-) TimerEvent: {}
+[24.924393] (-) TimerEvent: {}
+[25.024806] (-) TimerEvent: {}
+[25.125234] (-) TimerEvent: {}
+[25.225663] (-) TimerEvent: {}
+[25.326121] (-) TimerEvent: {}
+[25.426558] (-) TimerEvent: {}
+[25.527315] (-) TimerEvent: {}
+[25.627957] (-) TimerEvent: {}
+[25.728404] (-) TimerEvent: {}
+[25.828884] (-) TimerEvent: {}
+[25.929302] (-) TimerEvent: {}
+[26.029755] (-) TimerEvent: {}
+[26.130171] (-) TimerEvent: {}
+[26.230615] (-) TimerEvent: {}
+[26.331096] (-) TimerEvent: {}
+[26.431628] (-) TimerEvent: {}
+[26.532058] (-) TimerEvent: {}
+[26.632532] (-) TimerEvent: {}
+[26.733072] (-) TimerEvent: {}
+[26.833734] (-) TimerEvent: {}
+[26.934171] (-) TimerEvent: {}
+[27.034740] (-) TimerEvent: {}
+[27.135486] (-) TimerEvent: {}
+[27.236067] (-) TimerEvent: {}
+[27.336681] (-) TimerEvent: {}
+[27.437065] (-) TimerEvent: {}
+[27.537498] (-) TimerEvent: {}
+[27.637925] (-) TimerEvent: {}
+[27.738360] (-) TimerEvent: {}
+[27.838846] (-) TimerEvent: {}
+[27.939288] (-) TimerEvent: {}
+[28.039804] (-) TimerEvent: {}
+[28.140221] (-) TimerEvent: {}
+[28.240678] (-) TimerEvent: {}
+[28.341139] (-) TimerEvent: {}
+[28.441601] (-) TimerEvent: {}
+[28.542021] (-) TimerEvent: {}
+[28.642469] (-) TimerEvent: {}
+[28.742893] (-) TimerEvent: {}
+[28.843346] (-) TimerEvent: {}
+[28.943804] (-) TimerEvent: {}
+[28.963652] (ros2_laser_scan_merger) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger/src/main.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid scanMerger::update_point_cloud_rgb()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[28.963923] (ros2_laser_scan_merger) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger/src/main.cpp:76:57:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<float>::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[28.964080] (ros2_laser_scan_merger) StderrLine: {'line': b'   76 |       for (float i = temp_min_; i <= temp_max_ && \x1b[01;35m\x1b[Kcount < laser1_->ranges.size()\x1b[m\x1b[K;\n'}
+[28.964226] (ros2_laser_scan_merger) StderrLine: {'line': b'      |                                                   \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[28.965760] (ros2_laser_scan_merger) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger/src/main.cpp:150:57:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<float>::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[28.966016] (ros2_laser_scan_merger) StderrLine: {'line': b'  150 |       for (float i = temp_min_; i <= temp_max_ && \x1b[01;35m\x1b[Kcount < laser2_->ranges.size()\x1b[m\x1b[K;\n'}
+[28.966164] (ros2_laser_scan_merger) StderrLine: {'line': b'      |                                                   \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[29.043966] (-) TimerEvent: {}
+[29.144465] (-) TimerEvent: {}
+[29.244939] (-) TimerEvent: {}
+[29.345354] (-) TimerEvent: {}
+[29.445797] (-) TimerEvent: {}
+[29.546220] (-) TimerEvent: {}
+[29.646658] (-) TimerEvent: {}
+[29.747100] (-) TimerEvent: {}
+[29.847767] (-) TimerEvent: {}
+[29.948279] (-) TimerEvent: {}
+[30.048980] (-) TimerEvent: {}
+[30.149534] (-) TimerEvent: {}
+[30.249968] (-) TimerEvent: {}
+[30.350522] (-) TimerEvent: {}
+[30.451024] (-) TimerEvent: {}
+[30.551462] (-) TimerEvent: {}
+[30.651882] (-) TimerEvent: {}
+[30.752314] (-) TimerEvent: {}
+[30.852774] (-) TimerEvent: {}
+[30.953198] (-) TimerEvent: {}
+[31.053658] (-) TimerEvent: {}
+[31.154347] (-) TimerEvent: {}
+[31.254810] (-) TimerEvent: {}
+[31.355249] (-) TimerEvent: {}
+[31.455694] (-) TimerEvent: {}
+[31.556133] (-) TimerEvent: {}
+[31.656560] (-) TimerEvent: {}
+[31.756995] (-) TimerEvent: {}
+[31.857446] (-) TimerEvent: {}
+[31.957871] (-) TimerEvent: {}
+[32.058291] (-) TimerEvent: {}
+[32.158748] (-) TimerEvent: {}
+[32.259179] (-) TimerEvent: {}
+[32.359642] (-) TimerEvent: {}
+[32.460058] (-) TimerEvent: {}
+[32.560522] (-) TimerEvent: {}
+[32.660953] (-) TimerEvent: {}
+[32.761389] (-) TimerEvent: {}
+[32.861856] (-) TimerEvent: {}
+[32.962286] (-) TimerEvent: {}
+[33.062746] (-) TimerEvent: {}
+[33.163180] (-) TimerEvent: {}
+[33.263642] (-) TimerEvent: {}
+[33.364085] (-) TimerEvent: {}
+[33.464525] (-) TimerEvent: {}
+[33.564935] (-) TimerEvent: {}
+[33.665376] (-) TimerEvent: {}
+[33.765841] (-) TimerEvent: {}
+[33.866392] (-) TimerEvent: {}
+[33.966858] (-) TimerEvent: {}
+[34.067295] (-) TimerEvent: {}
+[34.167731] (-) TimerEvent: {}
+[34.268113] (-) TimerEvent: {}
+[34.368491] (-) TimerEvent: {}
+[34.468872] (-) TimerEvent: {}
+[34.569270] (-) TimerEvent: {}
+[34.638051] (ros2_laser_scan_merger) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable ros2_laser_scan_merger\x1b[0m\n'}
+[34.669435] (-) TimerEvent: {}
+[34.769896] (-) TimerEvent: {}
+[34.870406] (-) TimerEvent: {}
+[34.970973] (-) TimerEvent: {}
+[35.071700] (-) TimerEvent: {}
+[35.172177] (-) TimerEvent: {}
+[35.272719] (-) TimerEvent: {}
+[35.373283] (-) TimerEvent: {}
+[35.473953] (-) TimerEvent: {}
+[35.574627] (-) TimerEvent: {}
+[35.675264] (-) TimerEvent: {}
+[35.775956] (-) TimerEvent: {}
+[35.876609] (-) TimerEvent: {}
+[35.977377] (-) TimerEvent: {}
+[36.078261] (-) TimerEvent: {}
+[36.178753] (-) TimerEvent: {}
+[36.279238] (-) TimerEvent: {}
+[36.380096] (-) TimerEvent: {}
+[36.481149] (-) TimerEvent: {}
+[36.581824] (-) TimerEvent: {}
+[36.682367] (-) TimerEvent: {}
+[36.782801] (-) TimerEvent: {}
+[36.883267] (-) TimerEvent: {}
+[36.983787] (-) TimerEvent: {}
+[37.084485] (-) TimerEvent: {}
+[37.184966] (-) TimerEvent: {}
+[37.285541] (-) TimerEvent: {}
+[37.386080] (-) TimerEvent: {}
+[37.487170] (-) TimerEvent: {}
+[37.587672] (-) TimerEvent: {}
+[37.688383] (-) TimerEvent: {}
+[37.789077] (-) TimerEvent: {}
+[37.889521] (-) TimerEvent: {}
+[37.989946] (-) TimerEvent: {}
+[38.090374] (-) TimerEvent: {}
+[38.109166] (ros2_laser_scan_merger) StdoutLine: {'line': b'[100%] Built target ros2_laser_scan_merger\n'}
+[38.126694] (ros2_laser_scan_merger) CommandEnded: {'returncode': 0}
+[38.127634] (ros2_laser_scan_merger) JobProgress: {'identifier': 'ros2_laser_scan_merger', 'progress': 'install'}
+[38.138501] (ros2_laser_scan_merger) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/rein/amr_control/build/ros2_laser_scan_merger'], 'cwd': '/home/rein/amr_control/build/ros2_laser_scan_merger', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/rein/microros_ws/install/micro_ros_agent/lib:/home/rein/microros_ws/install/micro_ros_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein/amr_control/amr_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '4606'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/rein/amr_control/amr_ws/install:/home/rein/microros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1579,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1579'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/63189c8d_a545_43d8_8b7c_d6b688a2bc24'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.ZDYER3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.119'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver:/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger:/home/rein/amr_control/amr_ws/install/amr_odom:/home/rein/amr_control/amr_ws/install/amr_navigation:/home/rein/amr_control/amr_ws/install/amr_msgs:/home/rein/amr_control/amr_ws/install/amr_hardware:/home/rein/amr_control/amr_ws/install/amr_description:/home/rein/amr_control/amr_ws/install/amr_bringup:/home/rein/microros_ws/install/micro_ros_setup:/home/rein/microros_ws/install/micro_ros_agent:/home/rein/microros_ws/install/micro_ros_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/build/ros2_laser_scan_merger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/rein/amr_control/amr_ws/install/amr_odom/lib/python3.10/site-packages:/home/rein/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver:/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger:/home/rein/amr_control/amr_ws/install/amr_navigation:/home/rein/amr_control/amr_ws/install/amr_msgs:/home/rein/amr_control/amr_ws/install/amr_hardware:/home/rein/amr_control/amr_ws/install/amr_description:/home/rein/amr_control/amr_ws/install/amr_bringup:/home/rein/microros_ws/install/micro_ros_setup:/home/rein/microros_ws/install/micro_ros_agent:/home/rein/microros_ws/install/micro_ros_msgs:/home/rein/amr_control/amr_ws/install/amr_odom:/opt/ros/humble')]), 'shell': False}
+[38.156357] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[38.156731] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/launch\n'}
+[38.157031] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/launch/visualize_merge_2_scan.launch.py\n'}
+[38.190738] (-) TimerEvent: {}
+[38.263948] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/launch/merge_2_scan.launch.py\n'}
+[38.264457] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/config\n'}
+[38.264574] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/config/__pycache__\n'}
+[38.264656] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/config/__pycache__/amr_bringup_launch.cpython-310.pyc\n'}
+[38.271489] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/config/params.yaml\n'}
+[38.283916] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/config/amr_bringup_launch.py\n'}
+[38.290865] (-) TimerEvent: {}
+[38.301312] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/rviz\n'}
+[38.301873] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/rviz/ros2_laser_scan_merge.rviz\n'}
+[38.302343] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/lib/ros2_laser_scan_merger/ros2_laser_scan_merger\n'}
+[38.313377] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Set runtime path of "/home/rein/amr_control/install/ros2_laser_scan_merger/lib/ros2_laser_scan_merger/ros2_laser_scan_merger" to ""\n'}
+[38.313669] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ament_index/resource_index/package_run_dependencies/ros2_laser_scan_merger\n'}
+[38.314074] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ament_index/resource_index/parent_prefix_path/ros2_laser_scan_merger\n'}
+[38.314473] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/ament_prefix_path.sh\n'}
+[38.314786] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/ament_prefix_path.dsv\n'}
+[38.315071] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/path.sh\n'}
+[38.315353] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/path.dsv\n'}
+[38.315788] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.bash\n'}
+[38.316089] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.sh\n'}
+[38.316483] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.zsh\n'}
+[38.316982] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.dsv\n'}
+[38.317361] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.dsv\n'}
+[38.317924] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ament_index/resource_index/packages/ros2_laser_scan_merger\n'}
+[38.318442] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/cmake/ros2_laser_scan_mergerConfig.cmake\n'}
+[38.318764] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/cmake/ros2_laser_scan_mergerConfig-version.cmake\n'}
+[38.319207] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.xml\n'}
+[38.324915] (ros2_laser_scan_merger) CommandEnded: {'returncode': 0}
+[38.360383] (ros2_laser_scan_merger) JobEnded: {'identifier': 'ros2_laser_scan_merger', 'rc': 0}
+[38.361754] (-) EventReactorShutdown: {}

@@ -1,0 +1,1 @@
+/home/rein/amr_control/build/amr_hardware/ament_cmake_core/amr_hardwareConfig.cmake

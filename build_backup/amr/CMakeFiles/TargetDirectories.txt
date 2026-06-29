@@ -1,0 +1,9 @@
+/home/rein/amr_control/build/amr/CMakeFiles/uninstall.dir
+/home/rein/amr_control/build/amr/CMakeFiles/amr_uninstall.dir
+/home/rein/amr_control/build/amr/CMakeFiles/test.dir
+/home/rein/amr_control/build/amr/CMakeFiles/edit_cache.dir
+/home/rein/amr_control/build/amr/CMakeFiles/rebuild_cache.dir
+/home/rein/amr_control/build/amr/CMakeFiles/list_install_components.dir
+/home/rein/amr_control/build/amr/CMakeFiles/install.dir
+/home/rein/amr_control/build/amr/CMakeFiles/install/local.dir
+/home/rein/amr_control/build/amr/CMakeFiles/install/strip.dir

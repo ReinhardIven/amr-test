@@ -1,0 +1,32 @@
+running develop
+Removing /home/rein/amr_control/install/amr_odom/lib/python3.10/site-packages/amr-odom.egg-link (link to .)
+running egg_info
+writing ../../../build/amr_odom/amr_odom.egg-info/PKG-INFO
+writing dependency_links to ../../../build/amr_odom/amr_odom.egg-info/dependency_links.txt
+writing entry points to ../../../build/amr_odom/amr_odom.egg-info/entry_points.txt
+writing requirements to ../../../build/amr_odom/amr_odom.egg-info/requires.txt
+writing top-level names to ../../../build/amr_odom/amr_odom.egg-info/top_level.txt
+reading manifest file '../../../build/amr_odom/amr_odom.egg-info/SOURCES.txt'
+writing manifest file '../../../build/amr_odom/amr_odom.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/rein/amr_control/build/amr_odom/build
+creating /home/rein/amr_control/build/amr_odom/build/lib
+creating /home/rein/amr_control/build/amr_odom/build/lib/amr_odom
+copying amr_odom/__init__.py -> /home/rein/amr_control/build/amr_odom/build/lib/amr_odom
+copying amr_odom/zlac_odom_node.py -> /home/rein/amr_control/build/amr_odom/build/lib/amr_odom
+running install
+running install_lib
+creating /home/rein/amr_control/install/amr_odom/lib/python3.10/site-packages/amr_odom
+copying /home/rein/amr_control/build/amr_odom/build/lib/amr_odom/__init__.py -> /home/rein/amr_control/install/amr_odom/lib/python3.10/site-packages/amr_odom
+copying /home/rein/amr_control/build/amr_odom/build/lib/amr_odom/zlac_odom_node.py -> /home/rein/amr_control/install/amr_odom/lib/python3.10/site-packages/amr_odom
+byte-compiling /home/rein/amr_control/install/amr_odom/lib/python3.10/site-packages/amr_odom/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/rein/amr_control/install/amr_odom/lib/python3.10/site-packages/amr_odom/zlac_odom_node.py to zlac_odom_node.cpython-310.pyc
+running install_data
+copying resource/amr_odom -> /home/rein/amr_control/install/amr_odom/share/ament_index/resource_index/packages
+copying package.xml -> /home/rein/amr_control/install/amr_odom/share/amr_odom
+running install_egg_info
+Copying ../../../build/amr_odom/amr_odom.egg-info to /home/rein/amr_control/install/amr_odom/lib/python3.10/site-packages/amr_odom-0.0.0-py3.10.egg-info
+running install_scripts
+Installing zlac_odom_node script to /home/rein/amr_control/install/amr_odom/lib/amr_odom
+writing list of installed files to '/home/rein/amr_control/build/amr_odom/install.log'

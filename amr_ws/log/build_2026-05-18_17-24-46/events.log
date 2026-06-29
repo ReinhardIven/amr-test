@@ -1,0 +1,74 @@
+[0.000000] (-) TimerEvent: {}
+[0.000128] (-) JobUnselected: {'identifier': 'amr_bringup'}
+[0.000157] (-) JobUnselected: {'identifier': 'amr_description'}
+[0.000178] (-) JobUnselected: {'identifier': 'amr_hardware'}
+[0.000196] (-) JobUnselected: {'identifier': 'amr_msgs'}
+[0.000213] (-) JobUnselected: {'identifier': 'amr_navigation'}
+[0.000229] (-) JobUnselected: {'identifier': 'ros2_laser_scan_merger'}
+[0.000245] (-) JobUnselected: {'identifier': 'ydlidar_ros2_driver'}
+[0.000264] (amr_odom) JobQueued: {'identifier': 'amr_odom', 'dependencies': OrderedDict()}
+[0.000284] (amr_odom) JobStarted: {'identifier': 'amr_odom'}
+[0.098725] (-) TimerEvent: {}
+[0.199035] (-) TimerEvent: {}
+[0.299274] (-) TimerEvent: {}
+[0.399578] (-) TimerEvent: {}
+[0.499843] (-) TimerEvent: {}
+[0.600060] (-) TimerEvent: {}
+[0.700329] (-) TimerEvent: {}
+[0.800627] (-) TimerEvent: {}
+[0.900885] (-) TimerEvent: {}
+[1.001119] (-) TimerEvent: {}
+[1.101424] (-) TimerEvent: {}
+[1.206357] (-) TimerEvent: {}
+[1.306659] (-) TimerEvent: {}
+[1.406956] (-) TimerEvent: {}
+[1.507286] (-) TimerEvent: {}
+[1.607555] (-) TimerEvent: {}
+[1.649273] (amr_odom) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/amr_odom', 'build', '--build-base', '/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/build/amr_odom/build', 'install', '--record', '/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/build/amr_odom/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/src/amr_odom', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'USER': 'zulfan', 'LC_TIME': 'id_ID.UTF-8', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/zulfan', 'CYCLONEDDS_URI': 'file:///home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/cyclonedds.xml', 'OLDPWD': '/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/src/amr_odom', 'DESKTOP_SESSION': 'ubuntu-xorg', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'id_ID.UTF-8', 'MANAGERPID': '2345', 'SYSTEMD_EXEC_PID': '2644', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7004', 'COLCON_PREFIX_PATH': '/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/src/install', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'ibus', 'LOGNAME': 'zulfan', 'GAZEBO_HOSTNAME': '127.0.0.1', 'JOURNAL_STREAM': '8:14986', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'zulfan', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '2', 'PATH': '/opt/ros/humble/bin:/home/zulfan/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/zulfan/ardu_ws/Micro-XRCE-DDS-Gen/scripts', 'SESSION_MANAGER': 'local/zulfan-GL503VD:@/tmp/.ICE-unix/2617,unix/zulfan-GL503VD:/tmp/.ICE-unix/2617', 'INVOCATION_ID': '72af977aafe541c3adb241053a0ecfce', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'id_ID.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'IBUS_DISABLE_SNOOPER': '1', 'LC_TELEPHONE': 'id_ID.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu-xorg', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/src/install/amr_odom:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_odom:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/ydlidar_ros2_driver:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/ros2_laser_scan_merger:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_navigation:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_msgs:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_hardware:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_description:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_bringup:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'id_ID.UTF-8', 'TERMINATOR_UUID': 'urn:uuid:b9cf265e-d381-469e-9b17-c0ca11125ae1', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu-xorg', 'GAZEBO_IP': '127.0.0.1', 'LC_MEASUREMENT': 'id_ID.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'id_ID.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/build/amr_odom', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu-xorg:/usr/share/gnome:/home/zulfan/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/build/amr_odom/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_odom/lib/python3.10/site-packages:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/src/install/amr_odom/lib/python3.10/site-packages:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_odom/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'id_ID.UTF-8', 'LC_PAPER': 'id_ID.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/ydlidar_ros2_driver:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/ros2_laser_scan_merger:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_navigation:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_msgs:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_hardware:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_description:/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_bringup'}, 'shell': False}
+[1.707681] (-) TimerEvent: {}
+[1.807927] (-) TimerEvent: {}
+[1.908202] (-) TimerEvent: {}
+[2.008487] (-) TimerEvent: {}
+[2.108783] (-) TimerEvent: {}
+[2.209087] (-) TimerEvent: {}
+[2.309328] (-) TimerEvent: {}
+[2.310395] (amr_odom) StdoutLine: {'line': b'running egg_info\n'}
+[2.311100] (amr_odom) StdoutLine: {'line': b'creating ../../build/amr_odom/amr_odom.egg-info\n'}
+[2.335526] (amr_odom) StdoutLine: {'line': b'writing ../../build/amr_odom/amr_odom.egg-info/PKG-INFO\n'}
+[2.336075] (amr_odom) StdoutLine: {'line': b'writing dependency_links to ../../build/amr_odom/amr_odom.egg-info/dependency_links.txt\n'}
+[2.336267] (amr_odom) StdoutLine: {'line': b'writing entry points to ../../build/amr_odom/amr_odom.egg-info/entry_points.txt\n'}
+[2.336448] (amr_odom) StdoutLine: {'line': b'writing requirements to ../../build/amr_odom/amr_odom.egg-info/requires.txt\n'}
+[2.336555] (amr_odom) StdoutLine: {'line': b'writing top-level names to ../../build/amr_odom/amr_odom.egg-info/top_level.txt\n'}
+[2.336656] (amr_odom) StdoutLine: {'line': b"writing manifest file '../../build/amr_odom/amr_odom.egg-info/SOURCES.txt'\n"}
+[2.386951] (amr_odom) StdoutLine: {'line': b"reading manifest file '../../build/amr_odom/amr_odom.egg-info/SOURCES.txt'\n"}
+[2.387830] (amr_odom) StdoutLine: {'line': b"writing manifest file '../../build/amr_odom/amr_odom.egg-info/SOURCES.txt'\n"}
+[2.388042] (amr_odom) StdoutLine: {'line': b'running build\n'}
+[2.388214] (amr_odom) StdoutLine: {'line': b'running build_py\n'}
+[2.388406] (amr_odom) StdoutLine: {'line': b'creating /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/build/amr_odom/build\n'}
+[2.388551] (amr_odom) StdoutLine: {'line': b'creating /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/build/amr_odom/build/lib\n'}
+[2.388672] (amr_odom) StdoutLine: {'line': b'creating /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/build/amr_odom/build/lib/amr_odom\n'}
+[2.388795] (amr_odom) StdoutLine: {'line': b'copying amr_odom/__init__.py -> /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/build/amr_odom/build/lib/amr_odom\n'}
+[2.388917] (amr_odom) StdoutLine: {'line': b'copying amr_odom/zlac_odom_node.py -> /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/build/amr_odom/build/lib/amr_odom\n'}
+[2.389073] (amr_odom) StdoutLine: {'line': b'running install\n'}
+[2.394696] (amr_odom) StdoutLine: {'line': b'running install_lib\n'}
+[2.409379] (-) TimerEvent: {}
+[2.418407] (amr_odom) StdoutLine: {'line': b'creating /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_odom/lib/python3.10/site-packages/amr_odom\n'}
+[2.418646] (amr_odom) StdoutLine: {'line': b'copying /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/build/amr_odom/build/lib/amr_odom/__init__.py -> /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_odom/lib/python3.10/site-packages/amr_odom\n'}
+[2.418889] (amr_odom) StdoutLine: {'line': b'copying /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/build/amr_odom/build/lib/amr_odom/zlac_odom_node.py -> /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_odom/lib/python3.10/site-packages/amr_odom\n'}
+[2.419251] (amr_odom) StdoutLine: {'line': b'byte-compiling /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_odom/lib/python3.10/site-packages/amr_odom/__init__.py to __init__.cpython-310.pyc\n'}
+[2.419483] (amr_odom) StdoutLine: {'line': b'byte-compiling /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_odom/lib/python3.10/site-packages/amr_odom/zlac_odom_node.py to zlac_odom_node.cpython-310.pyc\n'}
+[2.420247] (amr_odom) StdoutLine: {'line': b'running install_data\n'}
+[2.420483] (amr_odom) StdoutLine: {'line': b'creating /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_odom/share/ament_index\n'}
+[2.420621] (amr_odom) StdoutLine: {'line': b'creating /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_odom/share/ament_index/resource_index\n'}
+[2.420751] (amr_odom) StdoutLine: {'line': b'creating /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_odom/share/ament_index/resource_index/packages\n'}
+[2.420913] (amr_odom) StdoutLine: {'line': b'copying resource/amr_odom -> /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_odom/share/ament_index/resource_index/packages\n'}
+[2.421099] (amr_odom) StdoutLine: {'line': b'copying package.xml -> /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_odom/share/amr_odom\n'}
+[2.421208] (amr_odom) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.447605] (amr_odom) StdoutLine: {'line': b'Copying ../../build/amr_odom/amr_odom.egg-info to /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_odom/lib/python3.10/site-packages/amr_odom-0.0.0-py3.10.egg-info\n'}
+[2.448508] (amr_odom) StdoutLine: {'line': b'running install_scripts\n'}
+[2.509466] (-) TimerEvent: {}
+[2.537436] (amr_odom) StdoutLine: {'line': b'Installing zlac_odom_node script to /home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/install/amr_odom/lib/amr_odom\n'}
+[2.537902] (amr_odom) StdoutLine: {'line': b"writing list of installed files to '/home/zulfan/Documents/Kuliah/SMT8/Penrek/Codebase/amr_ws/build/amr_odom/install.log'\n"}
+[2.583172] (amr_odom) CommandEnded: {'returncode': 0}
+[2.594014] (amr_odom) JobEnded: {'identifier': 'amr_odom', 'rc': 0}
+[2.594370] (-) EventReactorShutdown: {}

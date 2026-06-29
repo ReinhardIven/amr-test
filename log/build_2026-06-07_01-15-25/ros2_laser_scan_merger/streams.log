@@ -1,0 +1,29 @@
+[0.735s] Invoking command in '/home/rein/amr_control/build/ros2_laser_scan_merger': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/ros2_laser_scan_merger -- -j16 -l16
+[6.710s] [100%] Built target ros2_laser_scan_merger
+[6.735s] Invoked command in '/home/rein/amr_control/build/ros2_laser_scan_merger' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/ros2_laser_scan_merger -- -j16 -l16
+[6.853s] Invoking command in '/home/rein/amr_control/build/ros2_laser_scan_merger': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/ros2_laser_scan_merger
+[6.891s] -- Install configuration: ""
+[6.897s] -- Execute custom install script
+[7.003s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/launch/merge_2_scan.launch.py
+[7.004s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/launch/visualize_merge_2_scan.launch.py
+[7.111s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/config/__pycache__/amr_bringup_launch.cpython-310.pyc
+[7.111s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/config/amr_bringup_launch.py
+[7.112s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/config/params.yaml
+[7.113s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/rviz/ros2_laser_scan_merge.rviz
+[7.115s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/lib/ros2_laser_scan_merger/ros2_laser_scan_merger
+[7.115s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ament_index/resource_index/package_run_dependencies/ros2_laser_scan_merger
+[7.116s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ament_index/resource_index/parent_prefix_path/ros2_laser_scan_merger
+[7.116s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/ament_prefix_path.sh
+[7.117s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/ament_prefix_path.dsv
+[7.143s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/path.sh
+[7.173s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/path.dsv
+[7.174s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.bash
+[7.174s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.sh
+[7.175s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.zsh
+[7.176s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.dsv
+[7.176s] -- Symlinking: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.dsv
+[7.206s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ament_index/resource_index/packages/ros2_laser_scan_merger
+[7.207s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/cmake/ros2_laser_scan_mergerConfig.cmake
+[7.207s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/cmake/ros2_laser_scan_mergerConfig-version.cmake
+[7.208s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.xml
+[7.214s] Invoked command in '/home/rein/amr_control/build/ros2_laser_scan_merger' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/ros2_laser_scan_merger

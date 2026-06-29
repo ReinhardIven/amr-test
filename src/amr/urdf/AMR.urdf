@@ -1,0 +1,587 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="AMR">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.00486554251425142 -1.85613983383348E-06 0.0984331351669703"
+        rpy="0 0 0" />
+      <mass
+        value="40.0620462588381" />
+      <inertia
+        ixx="1.60645237394209"
+        ixy="0.00100231364142133"
+        ixz="-7.60754299740163E-06"
+        iyy="1.74539817361542"
+        iyz="6.2801955472731E-07"
+        izz="3.28195332667253" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="caster_fl_link">
+    <inertial>
+      <origin
+        xyz="0.00353082591899923 1.71408075261281E-05 0.00935483662829925"
+        rpy="0 0 0" />
+      <mass
+        value="0.459809219429024" />
+      <inertia
+        ixx="0.000435539615390831"
+        ixy="-2.01323494126204E-10"
+        ixz="-4.96876181079965E-06"
+        iyy="0.000757259108613047"
+        iyz="-4.30401222133462E-10"
+        izz="0.000440066087421535" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/caster_fl_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/caster_fl_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="caster_fl_joint"
+    type="continuous">
+    <origin
+      xyz="0.279999999999997 0.293000000000002 -0.0969000000000017"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="caster_fl_link" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="caster_fr_link">
+    <inertial>
+      <origin
+        xyz="0.00353082592073206 1.71408076553379E-05 0.00935483663002354"
+        rpy="0 0 0" />
+      <mass
+        value="0.459809219440088" />
+      <inertia
+        ixx="0.000435539615394933"
+        ixy="-2.01321869109044E-10"
+        ixz="-4.96876182528869E-06"
+        iyy="0.000757259108648758"
+        iyz="-4.30400287669901E-10"
+        izz="0.000440066087446061" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/caster_fr_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/caster_fr_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="caster_fr_joint"
+    type="continuous">
+    <origin
+      xyz="0.280000000000001 -0.292999999999998 -0.0969000000000017"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="caster_fr_link" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="rocker_left_link">
+    <inertial>
+      <origin
+        xyz="0.00646898635459148 -3.88578058618805E-15 0.00367820224054964"
+        rpy="0 0 0" />
+      <mass
+        value="1.54794270266581" />
+      <inertia
+        ixx="0.000467195672469047"
+        ixy="-5.30656832882971E-11"
+        ixz="-1.78383920510009E-11"
+        iyy="0.0127508508524932"
+        iyz="1.15087326335098E-11"
+        izz="0.0127398867766919" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/rocker_left_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.529411764705882 0.549019607843137 0.549019607843137 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/rocker_left_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="rocker_left_joint"
+    type="revolute">
+    <origin
+      xyz="-0.143000000000001 0.293000000000004 0.0135999999999984"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="rocker_left_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.5"
+      upper="0.5"
+      effort="100"
+      velocity="10" />
+  </joint>
+  <link
+    name="left_wheel_link">
+    <inertial>
+      <origin
+        xyz="5.55111512312578E-17 0.00092829660282534 0.0262738562589279"
+        rpy="0 0 0" />
+      <mass
+        value="2.88092662249129" />
+      <inertia
+        ixx="0.00343115283562007"
+        ixy="1.66665277334014E-17"
+        ixz="-4.7871899243266E-20"
+        iyy="0.00438439998573543"
+        iyz="-5.56821745840047E-21"
+        izz="0.00374372421545181" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/left_wheel_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/left_wheel_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_wheel_joint"
+    type="continuous">
+    <origin
+      xyz="0.186000000000002 -0.0660000000000046 -0.106999999999998"
+      rpy="0 0 0" />
+    <parent
+      link="rocker_left_link" />
+    <child
+      link="left_wheel_link" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+  <link
+    name="caster_rl_link">
+    <inertial>
+      <origin
+        xyz="0.00353082592073188 1.71408076552471E-05 0.00935483663002351"
+        rpy="0 0 0" />
+      <mass
+        value="0.459809219440086" />
+      <inertia
+        ixx="0.000435539615394932"
+        ixy="-2.01321866368299E-10"
+        ixz="-4.96876182528875E-06"
+        iyy="0.000757259108648756"
+        iyz="-4.30400287954744E-10"
+        izz="0.00044006608744606" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/caster_rl_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/caster_rl_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="caster_rl_joint"
+    type="continuous">
+    <origin
+      xyz="-0.212899999999998 0 -0.108499999999998"
+      rpy="0 0 0" />
+    <parent
+      link="rocker_left_link" />
+    <child
+      link="caster_rl_link" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="rocker_right_link">
+    <inertial>
+      <origin
+        xyz="0.00646898635459037 -3.59158517927977E-15 0.00367820224054968"
+        rpy="0 0 0" />
+      <mass
+        value="1.5479427026658" />
+      <inertia
+        ixx="0.000467195672469046"
+        ixy="-5.30656835905884E-11"
+        ixz="-1.78383917225579E-11"
+        iyy="0.0127508508524931"
+        iyz="1.15087326280055E-11"
+        izz="0.0127398867766919" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/rocker_right_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.529411764705882 0.549019607843137 0.549019607843137 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/rocker_right_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="rocker_right_joint"
+    type="revolute">
+    <origin
+      xyz="-0.142999999999999 -0.292999999999995 0.0135999999999984"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="rocker_right_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.5"
+      upper="0.5"
+      effort="100"
+      velocity="10" />
+  </joint>
+  <link
+    name="right_wheel_link">
+    <inertial>
+      <origin
+        xyz="-5.55111512312578E-17 -0.000928296602825451 0.0262738562589278"
+        rpy="0 0 0" />
+      <mass
+        value="2.88092662249128" />
+      <inertia
+        ixx="0.00343115283562006"
+        ixy="-7.95208372202529E-20"
+        ixz="-2.93412729456492E-20"
+        iyy="0.00438439998573542"
+        iyz="3.68286963365293E-20"
+        izz="0.0037437242154518" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/right_wheel_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/right_wheel_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_wheel_joint"
+    type="continuous">
+    <origin
+      xyz="0.186 0.0659999999999948 -0.106999999999998"
+      rpy="0 0 0" />
+    <parent
+      link="rocker_right_link" />
+    <child
+      link="right_wheel_link" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="caster_rr_link">
+    <inertial>
+      <origin
+        xyz="0.0035308259189991 1.71408075261298E-05 0.00935483662829928"
+        rpy="0 0 0" />
+      <mass
+        value="0.459809219429025" />
+      <inertia
+        ixx="0.000435539615390831"
+        ixy="-2.01323492072215E-10"
+        ixz="-4.96876181080011E-06"
+        iyy="0.000757259108613047"
+        iyz="-4.30401222322275E-10"
+        izz="0.000440066087421535" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/caster_rr_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/caster_rr_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="caster_rr_joint"
+    type="continuous">
+    <origin
+      xyz="-0.212900000000001 0 -0.108499999999998"
+      rpy="0 0 0" />
+    <parent
+      link="rocker_right_link" />
+    <child
+      link="caster_rr_link" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="lidar_front_right_link">
+    <inertial>
+      <origin
+        xyz="4.8747222828105E-05 4.95838220757119E-05 0.0157461986663082"
+        rpy="0 0 0" />
+      <mass
+        value="0.0430929843950718" />
+      <inertia
+        ixx="8.491434483929E-06"
+        ixy="-7.17695589785374E-08"
+        ixz="2.39587361544819E-08"
+        iyy="8.59532603814034E-06"
+        iyz="2.39074860659504E-08"
+        izz="9.40579450414115E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/lidar_front_right_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/lidar_front_right_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="lidar1_joint"
+    type="fixed">
+    <origin
+      xyz="0.341 -0.294 0.0446"
+      rpy="0 0 2.35619" />
+    <parent
+      link="base_link" />
+    <child
+      link="lidar_front_right_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="lidar_rear_left_link">
+    <inertial>
+      <origin
+        xyz="-4.87472228280911E-05 -4.95838220755385E-05 0.0157461986663081"
+        rpy="0 0 0" />
+      <mass
+        value="0.0430929843950718" />
+      <inertia
+        ixx="8.491434483929E-06"
+        ixy="-7.17695589785333E-08"
+        ixz="-2.39587361544747E-08"
+        iyy="8.59532603814032E-06"
+        iyz="-2.3907486065956E-08"
+        izz="9.40579450414114E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/lidar_rear_left_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/rein/amr_control/src/amr/meshes/lidar_rear_left_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="lidar2_joint"
+    type="fixed">
+    <origin
+      xyz="-0.341 0.294 0.0446"
+      rpy="0 0 -0.785398" />
+    <parent
+      link="base_link" />
+    <child
+      link="lidar_rear_left_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+</robot>

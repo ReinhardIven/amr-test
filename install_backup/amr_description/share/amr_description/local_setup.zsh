@@ -1,0 +1,1 @@
+/home/rein/amr_control/build/amr_description/ament_cmake_environment_hooks/local_setup.zsh

@@ -1,0 +1,85 @@
+[0.324s] Invoking command in '/home/rein/amr_control/build/ros2_laser_scan_merger': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/home/rein/amr_control/amr_ws/install/amr_odom:/opt/ros/humble /usr/bin/cmake /home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger -DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/install/ros2_laser_scan_merger
+[0.340s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.585s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.604s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.645s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.647s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.652s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.661s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.676s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.708s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.710s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.827s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.892s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.898s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[0.933s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.972s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[1.883s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.883s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.040s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.050s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.060s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.210s] -- Found Qhull version 8.0.2
+[2.378s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.536s] -- Found tf2_geometry_msgs: 0.25.19 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[2.537s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[2.538s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.611s] [33mCMake Warning (dev) at CMakeLists.txt:29 (find_package):
+[2.611s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[2.611s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[2.612s]   command to set the policy and suppress this warning.
+[2.612s] 
+[2.612s]   CMake variable PCL_ROOT is set to:
+[2.612s] 
+[2.612s]     /usr
+[2.612s] 
+[2.612s]   For compatibility, CMake is ignoring the variable.
+[2.612s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.612s] [0m
+[2.633s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.751s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.755s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.755s] -- Configured cppcheck include dirs: /home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger/include
+[2.755s] -- Configured cppcheck exclude dirs and/or files: 
+[2.759s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.759s] -- Configured cpplint exclude dirs and/or files: 
+[2.760s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.761s] -- Added test 'lint_cmake' to check CMake code style
+[2.761s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.765s] -- Added test 'uncrustify' to check C / C++ code style
+[2.766s] -- Configured uncrustify additional arguments: 
+[2.766s] -- Added test 'xmllint' to check XML markup files
+[2.766s] -- Configuring done
+[2.801s] -- Generating done
+[2.843s] -- Build files have been written to: /home/rein/amr_control/build/ros2_laser_scan_merger
+[2.860s] Invoked command in '/home/rein/amr_control/build/ros2_laser_scan_merger' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/home/rein/amr_control/amr_ws/install/amr_odom:/opt/ros/humble /usr/bin/cmake /home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger -DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/install/ros2_laser_scan_merger
+[2.863s] Invoking command in '/home/rein/amr_control/build/ros2_laser_scan_merger': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/home/rein/amr_control/amr_ws/install/amr_odom:/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/ros2_laser_scan_merger -- -j16 -l16
+[2.939s] [35m[1mConsolidate compiler generated dependencies of target ros2_laser_scan_merger[0m
+[2.965s] [100%] Built target ros2_laser_scan_merger
+[2.978s] Invoked command in '/home/rein/amr_control/build/ros2_laser_scan_merger' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/home/rein/amr_control/amr_ws/install/amr_odom:/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/ros2_laser_scan_merger -- -j16 -l16
+[2.981s] Invoking command in '/home/rein/amr_control/build/ros2_laser_scan_merger': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/home/rein/amr_control/amr_ws/install/amr_odom:/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/ros2_laser_scan_merger
+[2.996s] -- Install configuration: ""
+[2.997s] -- Execute custom install script
+[2.997s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/launch/merge_2_scan.launch.py
+[2.997s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/launch/visualize_merge_2_scan.launch.py
+[2.998s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/config/__pycache__/amr_bringup_launch.cpython-310.pyc
+[2.998s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/config/amr_bringup_launch.py
+[2.998s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/config/params.yaml
+[2.998s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/rviz/ros2_laser_scan_merge.rviz
+[2.998s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/lib/ros2_laser_scan_merger/ros2_laser_scan_merger
+[2.999s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ament_index/resource_index/package_run_dependencies/ros2_laser_scan_merger
+[2.999s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ament_index/resource_index/parent_prefix_path/ros2_laser_scan_merger
+[2.999s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/ament_prefix_path.sh
+[2.999s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/ament_prefix_path.dsv
+[2.999s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/path.sh
+[2.999s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/path.dsv
+[2.999s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.bash
+[2.999s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.sh
+[3.000s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.zsh
+[3.000s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.dsv
+[3.000s] -- Symlinking: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.dsv
+[3.019s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ament_index/resource_index/packages/ros2_laser_scan_merger
+[3.019s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/cmake/ros2_laser_scan_mergerConfig.cmake
+[3.020s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/cmake/ros2_laser_scan_mergerConfig-version.cmake
+[3.020s] -- Up-to-date symlink: /home/rein/amr_control/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.xml
+[3.022s] Invoked command in '/home/rein/amr_control/build/ros2_laser_scan_merger' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/home/rein/amr_control/amr_ws/install/amr_odom:/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/ros2_laser_scan_merger

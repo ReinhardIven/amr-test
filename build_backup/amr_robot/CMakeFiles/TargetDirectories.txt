@@ -1,0 +1,9 @@
+/home/rein/amr_control/build/amr_robot/CMakeFiles/uninstall.dir
+/home/rein/amr_control/build/amr_robot/CMakeFiles/amr_robot_uninstall.dir
+/home/rein/amr_control/build/amr_robot/CMakeFiles/test.dir
+/home/rein/amr_control/build/amr_robot/CMakeFiles/edit_cache.dir
+/home/rein/amr_control/build/amr_robot/CMakeFiles/rebuild_cache.dir
+/home/rein/amr_control/build/amr_robot/CMakeFiles/list_install_components.dir
+/home/rein/amr_control/build/amr_robot/CMakeFiles/install.dir
+/home/rein/amr_control/build/amr_robot/CMakeFiles/install/local.dir
+/home/rein/amr_control/build/amr_robot/CMakeFiles/install/strip.dir

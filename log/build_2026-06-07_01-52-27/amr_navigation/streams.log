@@ -1,0 +1,31 @@
+[1.936s] Invoking command in '/home/rein/amr_control/build/amr_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/opt/ros/humble /usr/bin/cmake /home/rein/amr_control/amr_ws/src/amr_navigation -DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/install/amr_navigation
+[3.505s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.162s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[7.695s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[10.227s] -- Added test 'lint_cmake' to check CMake code style
+[10.600s] -- Added test 'xmllint' to check XML markup files
+[11.459s] -- Configuring done
+[13.158s] -- Generating done
+[13.163s] -- Build files have been written to: /home/rein/amr_control/build/amr_navigation
+[13.170s] Invoked command in '/home/rein/amr_control/build/amr_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/opt/ros/humble /usr/bin/cmake /home/rein/amr_control/amr_ws/src/amr_navigation -DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/install/amr_navigation
+[13.174s] Invoking command in '/home/rein/amr_control/build/amr_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/amr_navigation -- -j16 -l16
+[13.233s] Invoked command in '/home/rein/amr_control/build/amr_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/amr_navigation -- -j16 -l16
+[13.236s] Invoking command in '/home/rein/amr_control/build/amr_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/amr_navigation
+[13.249s] -- Install configuration: ""
+[13.250s] -- Execute custom install script
+[13.250s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/ament_index/resource_index/package_run_dependencies/amr_navigation
+[13.250s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/ament_index/resource_index/parent_prefix_path/amr_navigation
+[13.250s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/environment/ament_prefix_path.sh
+[13.250s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/environment/ament_prefix_path.dsv
+[13.251s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/environment/path.sh
+[13.251s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/environment/path.dsv
+[13.251s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/local_setup.bash
+[13.251s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/local_setup.sh
+[13.251s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/local_setup.zsh
+[13.251s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/local_setup.dsv
+[13.251s] -- Symlinking: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/package.dsv
+[13.270s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/ament_index/resource_index/packages/amr_navigation
+[13.270s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/cmake/amr_navigationConfig.cmake
+[13.271s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/cmake/amr_navigationConfig-version.cmake
+[13.271s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/package.xml
+[13.274s] Invoked command in '/home/rein/amr_control/build/amr_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/amr_navigation

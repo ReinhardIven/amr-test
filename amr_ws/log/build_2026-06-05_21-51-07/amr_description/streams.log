@@ -1,0 +1,48 @@
+[0.232s] Invoking command in '/home/rein/amr_control/amr_ws/build/amr_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/amr_ws/build/amr_description -- -j16 -l16
+[1.798s] Invoked command in '/home/rein/amr_control/amr_ws/build/amr_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/amr_ws/build/amr_description -- -j16 -l16
+[1.848s] Invoking command in '/home/rein/amr_control/amr_ws/build/amr_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/amr_ws/build/amr_description
+[1.867s] -- Install configuration: ""
+[1.869s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/urdf
+[1.880s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/urdf/old_amr.urdf.xacro
+[1.880s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/urdf/amr.urdf.xacro
+[1.881s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/launch
+[1.881s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/launch/gazebo.launch.py
+[1.881s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/launch/amr_slam.launch.py
+[1.881s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/launch/view_model.launch.py
+[1.882s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/rviz
+[1.906s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/rviz/amr_config.rviz
+[1.907s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes
+[1.908s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/left_wheel_link.stl
+[1.908s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/base_link.stl
+[1.909s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/caster_rr_link.stl
+[1.909s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/lidar1_link.stl
+[1.909s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/right_wheel_link.stl
+[1.909s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/rocker_right_link.stl
+[1.910s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/caster_rl_link.stl
+[1.910s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/rocker_left_link.stl
+[1.910s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/caster_fl_link.stl
+[1.910s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/caster_fr_link.stl
+[1.914s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/lidar2_link.stl
+[1.914s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config
+[1.915s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/nav2_params.yaml
+[1.915s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/view_robot.rviz
+[1.916s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/front_lidar.yaml
+[1.916s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/mapper_params.yaml
+[1.916s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/mapper_params_online_async.yaml
+[1.916s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/rear_lidar.yaml
+[1.918s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/ament_index/resource_index/package_run_dependencies/amr_description
+[1.919s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/ament_index/resource_index/parent_prefix_path/amr_description
+[1.919s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/environment/ament_prefix_path.sh
+[1.919s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/environment/ament_prefix_path.dsv
+[1.919s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/environment/path.sh
+[1.919s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/environment/path.dsv
+[1.919s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/local_setup.bash
+[1.919s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/local_setup.sh
+[1.920s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/local_setup.zsh
+[1.920s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/local_setup.dsv
+[1.920s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/package.dsv
+[1.921s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/ament_index/resource_index/packages/amr_description
+[1.921s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/cmake/amr_descriptionConfig.cmake
+[1.921s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/cmake/amr_descriptionConfig-version.cmake
+[1.921s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/package.xml
+[2.457s] Invoked command in '/home/rein/amr_control/amr_ws/build/amr_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/amr_ws/build/amr_description

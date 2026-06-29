@@ -1,0 +1,61 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/rein/amr_control/amr_ws/build/amr_description
+-- Install configuration: ""
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/urdf
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/urdf/old_amr.urdf.xacro
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/urdf/amr.urdf.xacro
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/launch
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/launch/gazebo.launch.py
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/launch/amr_slam.launch.py
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/launch/view_model.launch.py
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/rviz
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/rviz/amr_config.rviz
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/left_wheel_link.stl
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/base_link.stl
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/caster_rr_link.stl
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/lidar1_link.stl
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/right_wheel_link.stl
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/rocker_right_link.stl
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/caster_rl_link.stl
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/rocker_left_link.stl
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/caster_fl_link.stl
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/caster_fr_link.stl
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/lidar2_link.stl
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/nav2_params.yaml
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/view_robot.rviz
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/front_lidar.yaml
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/mapper_params.yaml
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/mapper_params_online_async.yaml
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/rear_lidar.yaml
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/ament_index/resource_index/package_run_dependencies/amr_description
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/ament_index/resource_index/parent_prefix_path/amr_description
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/environment/ament_prefix_path.sh
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/environment/ament_prefix_path.dsv
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/environment/path.sh
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/environment/path.dsv
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/local_setup.bash
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/local_setup.sh
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/local_setup.zsh
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/local_setup.dsv
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/package.dsv
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/ament_index/resource_index/packages/amr_description
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/cmake/amr_descriptionConfig.cmake
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/cmake/amr_descriptionConfig-version.cmake
+-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/package.xml

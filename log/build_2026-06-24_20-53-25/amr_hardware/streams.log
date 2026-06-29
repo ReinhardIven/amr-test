@@ -1,0 +1,21 @@
+[0.740s] Invoking command in '/home/rein/amr_control/build/amr_hardware': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/amr_hardware -- -j16 -l16
+[4.932s] Invoked command in '/home/rein/amr_control/build/amr_hardware' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/amr_hardware -- -j16 -l16
+[5.372s] Invoking command in '/home/rein/amr_control/build/amr_hardware': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/amr_hardware
+[6.494s] -- Install configuration: ""
+[6.497s] -- Execute custom install script
+[6.497s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_hardware/share/ament_index/resource_index/package_run_dependencies/amr_hardware
+[6.497s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_hardware/share/ament_index/resource_index/parent_prefix_path/amr_hardware
+[6.497s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_hardware/share/amr_hardware/environment/ament_prefix_path.sh
+[6.498s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_hardware/share/amr_hardware/environment/ament_prefix_path.dsv
+[6.498s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_hardware/share/amr_hardware/environment/path.sh
+[6.498s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_hardware/share/amr_hardware/environment/path.dsv
+[6.498s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_hardware/share/amr_hardware/local_setup.bash
+[6.498s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_hardware/share/amr_hardware/local_setup.sh
+[6.499s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_hardware/share/amr_hardware/local_setup.zsh
+[6.499s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_hardware/share/amr_hardware/local_setup.dsv
+[6.499s] -- Symlinking: /home/rein/amr_control/install/amr_hardware/share/amr_hardware/package.dsv
+[6.499s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_hardware/share/ament_index/resource_index/packages/amr_hardware
+[6.499s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_hardware/share/amr_hardware/cmake/amr_hardwareConfig.cmake
+[6.500s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_hardware/share/amr_hardware/cmake/amr_hardwareConfig-version.cmake
+[6.500s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_hardware/share/amr_hardware/package.xml
+[6.913s] Invoked command in '/home/rein/amr_control/build/amr_hardware' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/amr_hardware

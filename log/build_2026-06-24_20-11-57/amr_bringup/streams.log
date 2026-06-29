@@ -1,0 +1,21 @@
+[0.257s] Invoking command in '/home/rein/amr_control/build/amr_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/amr_bringup -- -j16 -l16
+[2.358s] Invoked command in '/home/rein/amr_control/build/amr_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/amr_bringup -- -j16 -l16
+[2.606s] Invoking command in '/home/rein/amr_control/build/amr_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/amr_bringup
+[2.981s] -- Install configuration: ""
+[2.981s] -- Execute custom install script
+[2.981s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_bringup/share/ament_index/resource_index/package_run_dependencies/amr_bringup
+[3.078s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_bringup/share/ament_index/resource_index/parent_prefix_path/amr_bringup
+[3.191s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_bringup/share/amr_bringup/environment/ament_prefix_path.sh
+[3.238s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_bringup/share/amr_bringup/environment/ament_prefix_path.dsv
+[3.242s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_bringup/share/amr_bringup/environment/path.sh
+[3.245s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_bringup/share/amr_bringup/environment/path.dsv
+[3.256s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_bringup/share/amr_bringup/local_setup.bash
+[3.579s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_bringup/share/amr_bringup/local_setup.sh
+[3.582s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_bringup/share/amr_bringup/local_setup.zsh
+[3.587s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_bringup/share/amr_bringup/local_setup.dsv
+[3.588s] -- Symlinking: /home/rein/amr_control/install/amr_bringup/share/amr_bringup/package.dsv
+[3.943s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_bringup/share/ament_index/resource_index/packages/amr_bringup
+[4.059s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_bringup/share/amr_bringup/cmake/amr_bringupConfig.cmake
+[4.279s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_bringup/share/amr_bringup/cmake/amr_bringupConfig-version.cmake
+[4.279s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_bringup/share/amr_bringup/package.xml
+[7.022s] Invoked command in '/home/rein/amr_control/build/amr_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/amr_bringup

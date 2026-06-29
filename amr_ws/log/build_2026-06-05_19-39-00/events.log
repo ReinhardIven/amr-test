@@ -1,0 +1,1021 @@
+[0.000000] (-) TimerEvent: {}
+[0.000700] (amr_bringup) JobQueued: {'identifier': 'amr_bringup', 'dependencies': OrderedDict()}
+[0.001643] (amr_description) JobQueued: {'identifier': 'amr_description', 'dependencies': OrderedDict()}
+[0.001676] (amr_hardware) JobQueued: {'identifier': 'amr_hardware', 'dependencies': OrderedDict()}
+[0.001698] (amr_msgs) JobQueued: {'identifier': 'amr_msgs', 'dependencies': OrderedDict()}
+[0.001719] (amr_navigation) JobQueued: {'identifier': 'amr_navigation', 'dependencies': OrderedDict()}
+[0.001740] (amr_odom) JobQueued: {'identifier': 'amr_odom', 'dependencies': OrderedDict()}
+[0.001759] (ros2_laser_scan_merger) JobQueued: {'identifier': 'ros2_laser_scan_merger', 'dependencies': OrderedDict()}
+[0.001779] (ydlidar_ros2_driver) JobQueued: {'identifier': 'ydlidar_ros2_driver', 'dependencies': OrderedDict()}
+[0.001800] (amr_bringup) JobStarted: {'identifier': 'amr_bringup'}
+[0.071600] (amr_description) JobStarted: {'identifier': 'amr_description'}
+[0.078934] (amr_hardware) JobStarted: {'identifier': 'amr_hardware'}
+[0.087645] (amr_msgs) JobStarted: {'identifier': 'amr_msgs'}
+[0.096241] (amr_navigation) JobStarted: {'identifier': 'amr_navigation'}
+[0.099272] (-) TimerEvent: {}
+[0.104729] (amr_odom) JobStarted: {'identifier': 'amr_odom'}
+[0.147841] (ros2_laser_scan_merger) JobStarted: {'identifier': 'ros2_laser_scan_merger'}
+[0.156175] (ydlidar_ros2_driver) JobStarted: {'identifier': 'ydlidar_ros2_driver'}
+[0.171868] (amr_bringup) JobProgress: {'identifier': 'amr_bringup', 'progress': 'cmake'}
+[0.172889] (amr_bringup) Command: {'cmd': ['/usr/bin/cmake', '/home/rein/amr_control/amr_ws/src/amr_bringup', '-DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/amr_ws/install/amr_bringup'], 'cwd': '/home/rein/amr_control/amr_ws/build/amr_bringup', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/amr_bringup'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.194233] (amr_description) JobProgress: {'identifier': 'amr_description', 'progress': 'cmake'}
+[0.196171] (amr_description) Command: {'cmd': ['/usr/bin/cmake', '/home/rein/amr_control/amr_ws/src/amr_description', '-DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/amr_ws/install/amr_description'], 'cwd': '/home/rein/amr_control/amr_ws/build/amr_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/amr_description'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.198209] (amr_hardware) JobProgress: {'identifier': 'amr_hardware', 'progress': 'cmake'}
+[0.198522] (amr_hardware) Command: {'cmd': ['/usr/bin/cmake', '/home/rein/amr_control/amr_ws/src/amr_hardware', '-DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/amr_ws/install/amr_hardware'], 'cwd': '/home/rein/amr_control/amr_ws/build/amr_hardware', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/amr_hardware'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.201926] (-) TimerEvent: {}
+[0.202142] (amr_msgs) JobProgress: {'identifier': 'amr_msgs', 'progress': 'cmake'}
+[0.202475] (amr_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/rein/amr_control/amr_ws/src/amr_msgs', '-DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/amr_ws/install/amr_msgs'], 'cwd': '/home/rein/amr_control/amr_ws/build/amr_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/amr_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.205889] (amr_navigation) JobProgress: {'identifier': 'amr_navigation', 'progress': 'cmake'}
+[0.206676] (amr_navigation) Command: {'cmd': ['/usr/bin/cmake', '/home/rein/amr_control/amr_ws/src/amr_navigation', '-DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/amr_ws/install/amr_navigation'], 'cwd': '/home/rein/amr_control/amr_ws/build/amr_navigation', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/amr_navigation'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.302075] (-) TimerEvent: {}
+[0.402662] (-) TimerEvent: {}
+[0.503226] (-) TimerEvent: {}
+[0.603889] (-) TimerEvent: {}
+[0.653549] (ros2_laser_scan_merger) JobProgress: {'identifier': 'ros2_laser_scan_merger', 'progress': 'cmake'}
+[0.656020] (ros2_laser_scan_merger) Command: {'cmd': ['/usr/bin/cmake', '/home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger', '-DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger'], 'cwd': '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.664711] (ydlidar_ros2_driver) JobProgress: {'identifier': 'ydlidar_ros2_driver', 'progress': 'cmake'}
+[0.665976] (ydlidar_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '/home/rein/amr_control/amr_ws/src/ydlidar_ros2_driver', '-DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver'], 'cwd': '/home/rein/amr_control/amr_ws/build/ydlidar_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/ydlidar_ros2_driver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.704035] (-) TimerEvent: {}
+[0.804569] (-) TimerEvent: {}
+[0.905176] (-) TimerEvent: {}
+[1.005624] (-) TimerEvent: {}
+[1.106141] (-) TimerEvent: {}
+[1.206587] (-) TimerEvent: {}
+[1.307054] (-) TimerEvent: {}
+[1.407514] (-) TimerEvent: {}
+[1.507971] (-) TimerEvent: {}
+[1.608476] (-) TimerEvent: {}
+[1.709051] (-) TimerEvent: {}
+[1.809668] (-) TimerEvent: {}
+[1.910661] (-) TimerEvent: {}
+[2.011432] (-) TimerEvent: {}
+[2.112080] (-) TimerEvent: {}
+[2.212824] (-) TimerEvent: {}
+[2.313851] (-) TimerEvent: {}
+[2.414617] (-) TimerEvent: {}
+[2.515439] (-) TimerEvent: {}
+[2.616176] (-) TimerEvent: {}
+[2.716748] (-) TimerEvent: {}
+[2.817457] (-) TimerEvent: {}
+[2.918179] (-) TimerEvent: {}
+[2.950215] (amr_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[2.950614] (amr_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[2.950864] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[2.950965] (amr_hardware) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[2.951063] (amr_navigation) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[2.951475] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[2.951906] (amr_bringup) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[3.018375] (-) TimerEvent: {}
+[3.118976] (-) TimerEvent: {}
+[3.219588] (-) TimerEvent: {}
+[3.320311] (-) TimerEvent: {}
+[3.421284] (-) TimerEvent: {}
+[3.521938] (-) TimerEvent: {}
+[3.622551] (-) TimerEvent: {}
+[3.696959] (amr_odom) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/amr_odom', 'build', '--build-base', '/home/rein/amr_control/amr_ws/build/amr_odom/build', 'install', '--record', '/home/rein/amr_control/amr_ws/build/amr_odom/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/rein/amr_control/amr_ws/src/amr_odom', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'rein', 'LC_TIME': 'id_ID.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/rein', 'OLDPWD': '/home/rein', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'id_ID.UTF-8', 'SYSTEMD_EXEC_PID': '1608', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'rein', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'rein', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'id_ID.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'id_ID.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.T10JQ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.122', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'id_ID.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'id_ID.UTF-8', 'LC_IDENTIFICATION': 'id_ID.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/rein/amr_control/amr_ws/build/amr_odom', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/rein/amr_control/amr_ws/build/amr_odom/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rein/amr_control/amr_ws/install/amr_odom/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'id_ID.UTF-8', 'LC_PAPER': 'id_ID.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[3.722730] (-) TimerEvent: {}
+[3.823315] (-) TimerEvent: {}
+[3.923861] (-) TimerEvent: {}
+[4.024458] (-) TimerEvent: {}
+[4.054368] (amr_odom) StdoutLine: {'line': b'running egg_info\n'}
+[4.055425] (amr_odom) StdoutLine: {'line': b'writing ../../build/amr_odom/amr_odom.egg-info/PKG-INFO\n'}
+[4.055767] (amr_odom) StdoutLine: {'line': b'writing dependency_links to ../../build/amr_odom/amr_odom.egg-info/dependency_links.txt\n'}
+[4.056032] (amr_odom) StdoutLine: {'line': b'writing entry points to ../../build/amr_odom/amr_odom.egg-info/entry_points.txt\n'}
+[4.056344] (amr_odom) StdoutLine: {'line': b'writing requirements to ../../build/amr_odom/amr_odom.egg-info/requires.txt\n'}
+[4.056540] (amr_odom) StdoutLine: {'line': b'writing top-level names to ../../build/amr_odom/amr_odom.egg-info/top_level.txt\n'}
+[4.073559] (amr_odom) StdoutLine: {'line': b"reading manifest file '../../build/amr_odom/amr_odom.egg-info/SOURCES.txt'\n"}
+[4.074514] (amr_odom) StdoutLine: {'line': b"writing manifest file '../../build/amr_odom/amr_odom.egg-info/SOURCES.txt'\n"}
+[4.074942] (amr_odom) StdoutLine: {'line': b'running build\n'}
+[4.075191] (amr_odom) StdoutLine: {'line': b'running build_py\n'}
+[4.075437] (amr_odom) StdoutLine: {'line': b'running install\n'}
+[4.075668] (amr_odom) StdoutLine: {'line': b'running install_lib\n'}
+[4.077261] (amr_odom) StdoutLine: {'line': b'running install_data\n'}
+[4.077566] (amr_odom) StdoutLine: {'line': b'running install_egg_info\n'}
+[4.079826] (amr_odom) StdoutLine: {'line': b"removing '/home/rein/amr_control/amr_ws/install/amr_odom/lib/python3.10/site-packages/amr_odom-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[4.080346] (amr_odom) StdoutLine: {'line': b'Copying ../../build/amr_odom/amr_odom.egg-info to /home/rein/amr_control/amr_ws/install/amr_odom/lib/python3.10/site-packages/amr_odom-0.0.0-py3.10.egg-info\n'}
+[4.081590] (amr_odom) StdoutLine: {'line': b'running install_scripts\n'}
+[4.111573] (amr_odom) StdoutLine: {'line': b'Installing zlac_odom_node script to /home/rein/amr_control/amr_ws/install/amr_odom/lib/amr_odom\n'}
+[4.112219] (amr_odom) StdoutLine: {'line': b"writing list of installed files to '/home/rein/amr_control/amr_ws/build/amr_odom/install.log'\n"}
+[4.124961] (-) TimerEvent: {}
+[4.192761] (amr_odom) CommandEnded: {'returncode': 0}
+[4.225372] (-) TimerEvent: {}
+[4.286859] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[4.287199] (amr_bringup) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[4.291924] (amr_hardware) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[4.293099] (amr_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[4.295334] (amr_navigation) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[4.296219] (amr_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[4.298182] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[4.325478] (-) TimerEvent: {}
+[4.426013] (-) TimerEvent: {}
+[4.517056] (amr_bringup) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[4.517927] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[4.518179] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[4.518360] (amr_navigation) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[4.518786] (amr_hardware) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[4.519720] (amr_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[4.520066] (amr_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[4.526160] (-) TimerEvent: {}
+[4.626654] (-) TimerEvent: {}
+[4.698811] (amr_odom) JobEnded: {'identifier': 'amr_odom', 'rc': 0}
+[4.726898] (-) TimerEvent: {}
+[4.827638] (-) TimerEvent: {}
+[4.928572] (-) TimerEvent: {}
+[4.948550] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[4.949048] (amr_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[4.954374] (amr_hardware) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[4.954730] (amr_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[4.954870] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[4.955623] (amr_bringup) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[4.956871] (amr_navigation) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[4.960441] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[4.960637] (amr_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[4.961847] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[4.962048] (amr_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[4.964996] (amr_hardware) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[4.965232] (amr_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[4.965589] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[4.965797] (amr_hardware) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[4.965943] (amr_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[4.966124] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[4.967006] (amr_bringup) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[4.967437] (amr_bringup) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[4.967586] (amr_navigation) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[4.967908] (amr_navigation) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[5.028779] (-) TimerEvent: {}
+[5.119727] (amr_hardware) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[5.120780] (amr_navigation) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[5.121042] (amr_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[5.121298] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[5.121521] (amr_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[5.121733] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[5.121954] (amr_bringup) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[5.128881] (amr_hardware) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[5.129547] (-) TimerEvent: {}
+[5.129976] (amr_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[5.130265] (amr_navigation) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[5.130501] (amr_bringup) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[5.130727] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[5.130952] (amr_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[5.131194] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[5.229772] (-) TimerEvent: {}
+[5.330589] (-) TimerEvent: {}
+[5.357708] (amr_bringup) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[5.361765] (amr_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[5.362252] (amr_navigation) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[5.362454] (amr_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[5.363393] (amr_hardware) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[5.363631] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[5.365419] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[5.369346] (amr_bringup) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[5.369756] (amr_bringup) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[5.370402] (amr_bringup) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[5.372776] (amr_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[5.373350] (amr_navigation) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[5.373508] (amr_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[5.373792] (amr_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[5.373975] (amr_navigation) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[5.374232] (amr_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[5.374442] (amr_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[5.374527] (amr_navigation) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[5.374684] (amr_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[5.374808] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[5.375178] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[5.375806] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[5.394904] (amr_hardware) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[5.395967] (amr_hardware) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[5.396591] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[5.397556] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[5.397780] (amr_hardware) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[5.399089] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[5.430969] (-) TimerEvent: {}
+[5.485464] (amr_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[5.486163] (amr_hardware) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[5.486948] (amr_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[5.487192] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[5.487369] (amr_navigation) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[5.487525] (amr_bringup) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[5.487676] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[5.531178] (-) TimerEvent: {}
+[5.631819] (-) TimerEvent: {}
+[5.732431] (-) TimerEvent: {}
+[5.832868] (-) TimerEvent: {}
+[5.872042] (amr_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[5.874821] (amr_hardware) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[5.877366] (amr_description) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[5.878834] (amr_bringup) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[5.879080] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[5.883817] (amr_navigation) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[5.888430] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[5.932980] (-) TimerEvent: {}
+[6.033444] (-) TimerEvent: {}
+[6.133898] (-) TimerEvent: {}
+[6.234403] (-) TimerEvent: {}
+[6.235440] (amr_navigation) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[6.235700] (amr_bringup) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[6.280690] (amr_msgs) StdoutLine: {'line': b'-- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)\n'}
+[6.293592] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[6.293825] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[6.294091] (amr_hardware) StdoutLine: {'line': b'-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[6.297422] (amr_description) StdoutLine: {'line': b'-- Configuring done\n'}
+[6.303434] (amr_description) StdoutLine: {'line': b'-- Generating done\n'}
+[6.307243] (amr_description) StdoutLine: {'line': b'-- Build files have been written to: /home/rein/amr_control/amr_ws/build/amr_description\n'}
+[6.316351] (amr_description) CommandEnded: {'returncode': 0}
+[6.317577] (amr_description) JobProgress: {'identifier': 'amr_description', 'progress': 'build'}
+[6.320790] (amr_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rein/amr_control/amr_ws/build/amr_description', '--', '-j16', '-l16'], 'cwd': '/home/rein/amr_control/amr_ws/build/amr_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/amr_description'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[6.334580] (-) TimerEvent: {}
+[6.388463] (amr_description) CommandEnded: {'returncode': 0}
+[6.389379] (amr_description) JobProgress: {'identifier': 'amr_description', 'progress': 'install'}
+[6.404339] (amr_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/rein/amr_control/amr_ws/build/amr_description'], 'cwd': '/home/rein/amr_control/amr_ws/build/amr_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/amr_description'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[6.415390] (amr_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.415704] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/urdf\n'}
+[6.416026] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/urdf/old_amr.urdf.xacro\n'}
+[6.416378] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/urdf/amr.urdf.xacro\n'}
+[6.416584] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/launch\n'}
+[6.416857] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/launch/gazebo.launch.py\n'}
+[6.417052] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/launch/amr_slam.launch.py\n'}
+[6.417367] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/launch/view_model.launch.py\n'}
+[6.417529] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/rviz\n'}
+[6.417725] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/rviz/amr_config.rviz\n'}
+[6.417912] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes\n'}
+[6.418091] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/left_wheel_link.stl\n'}
+[6.418343] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/base_link.stl\n'}
+[6.430989] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/caster_rr_link.stl\n'}
+[6.432152] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/lidar1_link.stl\n'}
+[6.432516] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/right_wheel_link.stl\n'}
+[6.432765] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/rocker_right_link.stl\n'}
+[6.434656] (-) TimerEvent: {}
+[6.440002] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/caster_rl_link.stl\n'}
+[6.441269] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/rocker_left_link.stl\n'}
+[6.448702] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/caster_fl_link.stl\n'}
+[6.449879] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/caster_fr_link.stl\n'}
+[6.451063] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/meshes/lidar2_link.stl\n'}
+[6.451466] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config\n'}
+[6.451675] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/nav2_params.yaml\n'}
+[6.451987] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/view_robot.rviz\n'}
+[6.452193] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/front_lidar.yaml\n'}
+[6.452451] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/mapper_params.yaml\n'}
+[6.452598] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/mapper_params_online_async.yaml\n'}
+[6.452753] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/config/rear_lidar.yaml\n'}
+[6.453005] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/ament_index/resource_index/package_run_dependencies/amr_description\n'}
+[6.453265] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/ament_index/resource_index/parent_prefix_path/amr_description\n'}
+[6.453520] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/environment/ament_prefix_path.sh\n'}
+[6.453786] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/environment/ament_prefix_path.dsv\n'}
+[6.454037] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/environment/path.sh\n'}
+[6.454297] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/environment/path.dsv\n'}
+[6.454554] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/local_setup.bash\n'}
+[6.454817] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/local_setup.sh\n'}
+[6.455072] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/local_setup.zsh\n'}
+[6.455326] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/local_setup.dsv\n'}
+[6.455515] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/package.dsv\n'}
+[6.455734] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/ament_index/resource_index/packages/amr_description\n'}
+[6.455993] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/cmake/amr_descriptionConfig.cmake\n'}
+[6.456240] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/cmake/amr_descriptionConfig-version.cmake\n'}
+[6.456494] (amr_description) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_description/share/amr_description/package.xml\n'}
+[6.459787] (amr_description) CommandEnded: {'returncode': 0}
+[6.490199] (amr_description) JobEnded: {'identifier': 'amr_description', 'rc': 0}
+[6.534823] (-) TimerEvent: {}
+[6.630916] (amr_hardware) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[6.631571] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[6.631819] (amr_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[6.632045] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[6.634916] (-) TimerEvent: {}
+[6.638684] (amr_bringup) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[6.640942] (amr_bringup) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[6.641207] (amr_navigation) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[6.642609] (amr_bringup) StdoutLine: {'line': b'-- Configuring done\n'}
+[6.644990] (amr_navigation) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[6.647013] (amr_bringup) StdoutLine: {'line': b'-- Generating done\n'}
+[6.648223] (amr_navigation) StdoutLine: {'line': b'-- Configuring done\n'}
+[6.649500] (amr_bringup) StdoutLine: {'line': b'-- Build files have been written to: /home/rein/amr_control/amr_ws/build/amr_bringup\n'}
+[6.655558] (amr_bringup) CommandEnded: {'returncode': 0}
+[6.656609] (amr_bringup) JobProgress: {'identifier': 'amr_bringup', 'progress': 'build'}
+[6.656915] (amr_navigation) StdoutLine: {'line': b'-- Generating done\n'}
+[6.657946] (amr_bringup) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rein/amr_control/amr_ws/build/amr_bringup', '--', '-j16', '-l16'], 'cwd': '/home/rein/amr_control/amr_ws/build/amr_bringup', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/amr_bringup'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[6.661642] (amr_navigation) StdoutLine: {'line': b'-- Build files have been written to: /home/rein/amr_control/amr_ws/build/amr_navigation\n'}
+[6.663612] (amr_hardware) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[6.664156] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[6.664476] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[6.664691] (amr_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[6.672314] (amr_navigation) CommandEnded: {'returncode': 0}
+[6.673233] (amr_navigation) JobProgress: {'identifier': 'amr_navigation', 'progress': 'build'}
+[6.673680] (amr_navigation) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rein/amr_control/amr_ws/build/amr_navigation', '--', '-j16', '-l16'], 'cwd': '/home/rein/amr_control/amr_ws/build/amr_navigation', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/amr_navigation'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[6.724561] (amr_bringup) CommandEnded: {'returncode': 0}
+[6.725691] (amr_bringup) JobProgress: {'identifier': 'amr_bringup', 'progress': 'install'}
+[6.726127] (amr_bringup) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/rein/amr_control/amr_ws/build/amr_bringup'], 'cwd': '/home/rein/amr_control/amr_ws/build/amr_bringup', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/amr_bringup'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[6.735059] (-) TimerEvent: {}
+[6.738671] (amr_bringup) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.739099] (amr_bringup) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_bringup/share/ament_index/resource_index/package_run_dependencies/amr_bringup\n'}
+[6.739439] (amr_bringup) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_bringup/share/ament_index/resource_index/parent_prefix_path/amr_bringup\n'}
+[6.739745] (amr_bringup) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/environment/ament_prefix_path.sh\n'}
+[6.740034] (amr_bringup) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/environment/ament_prefix_path.dsv\n'}
+[6.740358] (amr_bringup) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/environment/path.sh\n'}
+[6.740505] (amr_bringup) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/environment/path.dsv\n'}
+[6.740724] (amr_bringup) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/local_setup.bash\n'}
+[6.740933] (amr_bringup) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/local_setup.sh\n'}
+[6.741156] (amr_bringup) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/local_setup.zsh\n'}
+[6.741336] (amr_bringup) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/local_setup.dsv\n'}
+[6.741479] (amr_bringup) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/package.dsv\n'}
+[6.741745] (amr_bringup) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_bringup/share/ament_index/resource_index/packages/amr_bringup\n'}
+[6.742186] (amr_bringup) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/cmake/amr_bringupConfig.cmake\n'}
+[6.742787] (amr_navigation) CommandEnded: {'returncode': 0}
+[6.743240] (amr_bringup) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/cmake/amr_bringupConfig-version.cmake\n'}
+[6.743374] (amr_bringup) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/package.xml\n'}
+[6.743722] (amr_navigation) JobProgress: {'identifier': 'amr_navigation', 'progress': 'install'}
+[6.744138] (amr_navigation) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/rein/amr_control/amr_ws/build/amr_navigation'], 'cwd': '/home/rein/amr_control/amr_ws/build/amr_navigation', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/amr_navigation'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[6.746649] (amr_bringup) CommandEnded: {'returncode': 0}
+[6.752834] (amr_hardware) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[6.753344] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[6.753787] (amr_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[6.753952] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[6.758442] (amr_navigation) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.760519] (amr_navigation) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_navigation/share/ament_index/resource_index/package_run_dependencies/amr_navigation\n'}
+[6.760680] (amr_navigation) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_navigation/share/ament_index/resource_index/parent_prefix_path/amr_navigation\n'}
+[6.760780] (amr_navigation) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/environment/ament_prefix_path.sh\n'}
+[6.761143] (amr_navigation) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/environment/ament_prefix_path.dsv\n'}
+[6.761801] (amr_navigation) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/environment/path.sh\n'}
+[6.762063] (amr_navigation) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/environment/path.dsv\n'}
+[6.762436] (amr_navigation) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/local_setup.bash\n'}
+[6.762715] (amr_navigation) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/local_setup.sh\n'}
+[6.762854] (amr_navigation) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/local_setup.zsh\n'}
+[6.763367] (amr_navigation) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/local_setup.dsv\n'}
+[6.763488] (amr_navigation) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/package.dsv\n'}
+[6.763603] (amr_navigation) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_navigation/share/ament_index/resource_index/packages/amr_navigation\n'}
+[6.764031] (amr_navigation) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/cmake/amr_navigationConfig.cmake\n'}
+[6.764547] (amr_navigation) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/cmake/amr_navigationConfig-version.cmake\n'}
+[6.764797] (amr_navigation) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/package.xml\n'}
+[6.765930] (amr_bringup) JobEnded: {'identifier': 'amr_bringup', 'rc': 0}
+[6.767326] (amr_navigation) CommandEnded: {'returncode': 0}
+[6.781476] (amr_navigation) JobEnded: {'identifier': 'amr_navigation', 'rc': 0}
+[6.835227] (-) TimerEvent: {}
+[6.877613] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[6.877913] (amr_hardware) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[6.878080] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[6.878252] (amr_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[6.935427] (-) TimerEvent: {}
+[6.989948] (amr_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[6.990261] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[6.990431] (amr_hardware) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[6.990582] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[7.035865] (-) TimerEvent: {}
+[7.080534] (amr_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[7.135993] (-) TimerEvent: {}
+[7.215253] (amr_msgs) StdoutLine: {'line': b'-- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[7.236175] (-) TimerEvent: {}
+[7.325161] (amr_msgs) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[7.336304] (-) TimerEvent: {}
+[7.360799] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[7.361188] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[7.361437] (amr_hardware) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[7.373818] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[7.374354] (amr_hardware) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[7.374601] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[7.382014] (amr_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[7.436422] (-) TimerEvent: {}
+[7.512879] (amr_msgs) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[7.514692] (amr_msgs) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[7.516371] (amr_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[7.522292] (amr_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[7.525134] (amr_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/rein/amr_control/amr_ws/build/amr_msgs\n'}
+[7.535602] (amr_msgs) CommandEnded: {'returncode': 0}
+[7.536785] (-) TimerEvent: {}
+[7.537105] (amr_msgs) JobProgress: {'identifier': 'amr_msgs', 'progress': 'build'}
+[7.538214] (amr_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rein/amr_control/amr_ws/build/amr_msgs', '--', '-j16', '-l16'], 'cwd': '/home/rein/amr_control/amr_ws/build/amr_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/amr_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[7.612957] (amr_msgs) CommandEnded: {'returncode': 0}
+[7.614185] (amr_msgs) JobProgress: {'identifier': 'amr_msgs', 'progress': 'install'}
+[7.614562] (amr_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/rein/amr_control/amr_ws/build/amr_msgs'], 'cwd': '/home/rein/amr_control/amr_ws/build/amr_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/amr_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[7.626658] (amr_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.626955] (amr_msgs) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_msgs/share/ament_index/resource_index/package_run_dependencies/amr_msgs\n'}
+[7.627363] (amr_msgs) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_msgs/share/ament_index/resource_index/parent_prefix_path/amr_msgs\n'}
+[7.627737] (amr_msgs) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/environment/ament_prefix_path.sh\n'}
+[7.627982] (amr_msgs) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/environment/ament_prefix_path.dsv\n'}
+[7.628233] (amr_msgs) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/environment/path.sh\n'}
+[7.628469] (amr_msgs) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/environment/path.dsv\n'}
+[7.628716] (amr_msgs) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/local_setup.bash\n'}
+[7.628968] (amr_msgs) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/local_setup.sh\n'}
+[7.629238] (amr_msgs) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/local_setup.zsh\n'}
+[7.629485] (amr_msgs) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/local_setup.dsv\n'}
+[7.629719] (amr_msgs) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/package.dsv\n'}
+[7.630038] (amr_msgs) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_msgs/share/ament_index/resource_index/packages/amr_msgs\n'}
+[7.630361] (amr_msgs) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/cmake/amr_msgsConfig.cmake\n'}
+[7.630577] (amr_msgs) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/cmake/amr_msgsConfig-version.cmake\n'}
+[7.630821] (amr_msgs) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/package.xml\n'}
+[7.633819] (amr_msgs) CommandEnded: {'returncode': 0}
+[7.637024] (-) TimerEvent: {}
+[7.658224] (amr_msgs) JobEnded: {'identifier': 'amr_msgs', 'rc': 0}
+[7.737195] (-) TimerEvent: {}
+[7.837612] (-) TimerEvent: {}
+[7.938095] (-) TimerEvent: {}
+[7.991471] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[7.991969] (amr_hardware) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[7.992349] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[8.038242] (-) TimerEvent: {}
+[8.113246] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[8.113647] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[8.113772] (amr_hardware) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[8.138346] (-) TimerEvent: {}
+[8.179552] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[8.181664] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[8.182669] (amr_hardware) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[8.238799] (-) TimerEvent: {}
+[8.253038] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[8.253348] (amr_hardware) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[8.253526] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[8.338903] (-) TimerEvent: {}
+[8.439340] (-) TimerEvent: {}
+[8.509099] (amr_hardware) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[8.510226] (amr_hardware) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[8.517188] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[8.517698] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[8.521169] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[8.522404] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[8.539484] (-) TimerEvent: {}
+[8.639982] (-) TimerEvent: {}
+[8.671127] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[8.671446] (amr_hardware) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[8.673093] (amr_hardware) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[8.673925] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[8.674254] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[8.676684] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[8.740105] (-) TimerEvent: {}
+[8.840583] (-) TimerEvent: {}
+[8.923373] (amr_hardware) StdoutLine: {'line': b'-- Found rclpy: 3.3.21 (/opt/ros/humble/share/rclpy/cmake)\n'}
+[8.932995] (amr_hardware) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[8.933333] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[8.933505] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[8.940715] (-) TimerEvent: {}
+[8.985745] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)\n'}
+[8.994906] (amr_hardware) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[8.995184] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[9.040870] (-) TimerEvent: {}
+[9.075460] (amr_hardware) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[9.077806] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[9.140985] (-) TimerEvent: {}
+[9.207012] (amr_hardware) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[9.208896] (amr_hardware) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[9.210542] (amr_hardware) StdoutLine: {'line': b'-- Configuring done\n'}
+[9.211460] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Checking for module 'eigen3'\n"}
+[9.212891] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[9.217994] (amr_hardware) StdoutLine: {'line': b'-- Generating done\n'}
+[9.221317] (amr_hardware) StdoutLine: {'line': b'-- Build files have been written to: /home/rein/amr_control/amr_ws/build/amr_hardware\n'}
+[9.233656] (amr_hardware) CommandEnded: {'returncode': 0}
+[9.234671] (amr_hardware) JobProgress: {'identifier': 'amr_hardware', 'progress': 'build'}
+[9.235136] (amr_hardware) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rein/amr_control/amr_ws/build/amr_hardware', '--', '-j16', '-l16'], 'cwd': '/home/rein/amr_control/amr_ws/build/amr_hardware', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/amr_hardware'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[9.241135] (-) TimerEvent: {}
+[9.286933] (ros2_laser_scan_merger) StdoutLine: {'line': b'--   Found eigen3, version 3.4.0\n'}
+[9.315999] (amr_hardware) CommandEnded: {'returncode': 0}
+[9.316701] (amr_hardware) JobProgress: {'identifier': 'amr_hardware', 'progress': 'install'}
+[9.317654] (amr_hardware) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/rein/amr_control/amr_ws/build/amr_hardware'], 'cwd': '/home/rein/amr_control/amr_ws/build/amr_hardware', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/amr_hardware'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[9.328189] (amr_hardware) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[9.328522] (amr_hardware) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/ament_index/resource_index/package_run_dependencies/amr_hardware\n'}
+[9.328936] (amr_hardware) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/ament_index/resource_index/parent_prefix_path/amr_hardware\n'}
+[9.329392] (amr_hardware) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/environment/ament_prefix_path.sh\n'}
+[9.329672] (amr_hardware) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/environment/ament_prefix_path.dsv\n'}
+[9.329966] (amr_hardware) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/environment/path.sh\n'}
+[9.330259] (amr_hardware) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/environment/path.dsv\n'}
+[9.330541] (amr_hardware) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/local_setup.bash\n'}
+[9.330820] (amr_hardware) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/local_setup.sh\n'}
+[9.331221] (amr_hardware) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/local_setup.zsh\n'}
+[9.331406] (amr_hardware) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/local_setup.dsv\n'}
+[9.331655] (amr_hardware) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/package.dsv\n'}
+[9.332024] (amr_hardware) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/ament_index/resource_index/packages/amr_hardware\n'}
+[9.332453] (amr_hardware) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/cmake/amr_hardwareConfig.cmake\n'}
+[9.332673] (amr_hardware) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/cmake/amr_hardwareConfig-version.cmake\n'}
+[9.332949] (amr_hardware) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/package.xml\n'}
+[9.336235] (amr_hardware) CommandEnded: {'returncode': 0}
+[9.341140] (-) TimerEvent: {}
+[9.441499] (-) TimerEvent: {}
+[9.480563] (amr_hardware) JobEnded: {'identifier': 'amr_hardware', 'rc': 0}
+[9.541758] (-) TimerEvent: {}
+[9.596000] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") \n'}
+[9.596390] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[9.617170] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[9.627324] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[9.627776] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/rein/amr_control/amr_ws/src/ydlidar_ros2_driver/src\n'}
+[9.627910] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[9.635657] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[9.635844] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[9.637140] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[9.639531] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[9.640923] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[9.641820] (-) TimerEvent: {}
+[9.648595] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[9.648796] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[9.650081] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[9.652074] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Configuring done\n'}
+[9.742083] (-) TimerEvent: {}
+[9.817961] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Generating done\n'}
+[9.833446] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Build files have been written to: /home/rein/amr_control/amr_ws/build/ydlidar_ros2_driver\n'}
+[9.842256] (-) TimerEvent: {}
+[9.859592] (ydlidar_ros2_driver) CommandEnded: {'returncode': 0}
+[9.860650] (ydlidar_ros2_driver) JobProgress: {'identifier': 'ydlidar_ros2_driver', 'progress': 'build'}
+[9.861585] (ydlidar_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rein/amr_control/amr_ws/build/ydlidar_ros2_driver', '--', '-j16', '-l16'], 'cwd': '/home/rein/amr_control/amr_ws/build/ydlidar_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/ydlidar_ros2_driver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[9.942389] (-) TimerEvent: {}
+[9.965571] (ydlidar_ros2_driver) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/ydlidar_ros2_driver_node.dir/src/ydlidar_ros2_driver_node.cpp.o\x1b[0m\n'}
+[9.969248] (ydlidar_ros2_driver) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/ydlidar_ros2_driver_client.dir/src/ydlidar_ros2_driver_client.cpp.o\x1b[0m\n'}
+[10.042543] (-) TimerEvent: {}
+[10.060847] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Checking for module 'flann'\n"}
+[10.142667] (-) TimerEvent: {}
+[10.147158] (ros2_laser_scan_merger) StdoutLine: {'line': b'--   Found flann, version 1.9.1\n'}
+[10.242808] (-) TimerEvent: {}
+[10.282929] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  \n'}
+[10.283261] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)\n'}
+[10.343289] (-) TimerEvent: {}
+[10.444310] (-) TimerEvent: {}
+[10.545022] (-) TimerEvent: {}
+[10.645965] (-) TimerEvent: {}
+[10.746729] (-) TimerEvent: {}
+[10.847465] (-) TimerEvent: {}
+[10.948319] (-) TimerEvent: {}
+[11.048952] (-) TimerEvent: {}
+[11.149519] (-) TimerEvent: {}
+[11.250130] (-) TimerEvent: {}
+[11.350728] (-) TimerEvent: {}
+[11.451388] (-) TimerEvent: {}
+[11.552031] (-) TimerEvent: {}
+[11.652731] (-) TimerEvent: {}
+[11.753422] (-) TimerEvent: {}
+[11.854302] (-) TimerEvent: {}
+[11.955012] (-) TimerEvent: {}
+[12.055927] (-) TimerEvent: {}
+[12.156642] (-) TimerEvent: {}
+[12.257286] (-) TimerEvent: {}
+[12.357951] (-) TimerEvent: {}
+[12.458904] (-) TimerEvent: {}
+[12.559641] (-) TimerEvent: {}
+[12.660528] (-) TimerEvent: {}
+[12.761230] (-) TimerEvent: {}
+[12.861817] (-) TimerEvent: {}
+[12.962485] (-) TimerEvent: {}
+[13.063157] (-) TimerEvent: {}
+[13.163736] (-) TimerEvent: {}
+[13.264230] (-) TimerEvent: {}
+[13.364743] (-) TimerEvent: {}
+[13.465361] (-) TimerEvent: {}
+[13.565979] (-) TimerEvent: {}
+[13.666474] (-) TimerEvent: {}
+[13.766995] (-) TimerEvent: {}
+[13.867593] (-) TimerEvent: {}
+[13.968224] (-) TimerEvent: {}
+[14.068780] (-) TimerEvent: {}
+[14.169263] (-) TimerEvent: {}
+[14.269798] (-) TimerEvent: {}
+[14.370361] (-) TimerEvent: {}
+[14.470898] (-) TimerEvent: {}
+[14.571571] (-) TimerEvent: {}
+[14.672008] (-) TimerEvent: {}
+[14.772480] (-) TimerEvent: {}
+[14.872923] (-) TimerEvent: {}
+[14.973719] (-) TimerEvent: {}
+[15.074190] (-) TimerEvent: {}
+[15.174637] (-) TimerEvent: {}
+[15.275087] (-) TimerEvent: {}
+[15.375595] (-) TimerEvent: {}
+[15.476053] (-) TimerEvent: {}
+[15.576551] (-) TimerEvent: {}
+[15.677209] (-) TimerEvent: {}
+[15.777682] (-) TimerEvent: {}
+[15.878175] (-) TimerEvent: {}
+[15.978607] (-) TimerEvent: {}
+[15.982871] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Checking for module 'libusb-1.0'\n"}
+[16.078770] (-) TimerEvent: {}
+[16.091548] (ros2_laser_scan_merger) StdoutLine: {'line': b'--   Found libusb-1.0, version 1.0.25\n'}
+[16.178907] (-) TimerEvent: {}
+[16.204998] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  \n'}
+[16.209150] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[16.279062] (-) TimerEvent: {}
+[16.379564] (-) TimerEvent: {}
+[16.387917] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[16.479720] (-) TimerEvent: {}
+[16.580194] (-) TimerEvent: {}
+[16.591597] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rein/amr_control/amr_ws/src/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[16.591958] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rein/amr_control/amr_ws/src/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:191:54:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Krequest_header\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[16.592142] (ydlidar_ros2_driver) StderrLine: {'line': b'  191 |     [&laser](\x1b[01;35m\x1b[Kconst std::shared_ptr<rmw_request_id_t> request_header\x1b[m\x1b[K,\n'}
+[16.592305] (ydlidar_ros2_driver) StderrLine: {'line': b'      |              \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.592443] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rein/amr_control/amr_ws/src/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:192:56:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kreq\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[16.592620] (ydlidar_ros2_driver) StderrLine: {'line': b'  192 |   \x1b[01;35m\x1b[Kconst std::shared_ptr<std_srvs::srv::Empty::Request> req\x1b[m\x1b[K,\n'}
+[16.592755] (ydlidar_ros2_driver) StderrLine: {'line': b'      |   \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[16.592885] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rein/amr_control/amr_ws/src/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:193:51:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kresponse\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[16.593022] (ydlidar_ros2_driver) StderrLine: {'line': b'  193 |   \x1b[01;35m\x1b[Kstd::shared_ptr<std_srvs::srv::Empty::Response> response\x1b[m\x1b[K) -> bool\n'}
+[16.593176] (ydlidar_ros2_driver) StderrLine: {'line': b'      |   \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~\x1b[m\x1b[K\n'}
+[16.611286] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rein/amr_control/amr_ws/src/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[16.611578] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rein/amr_control/amr_ws/src/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:201:54:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Krequest_header\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[16.611736] (ydlidar_ros2_driver) StderrLine: {'line': b'  201 |     [&laser](\x1b[01;35m\x1b[Kconst std::shared_ptr<rmw_request_id_t> request_header\x1b[m\x1b[K,\n'}
+[16.611872] (ydlidar_ros2_driver) StderrLine: {'line': b'      |              \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.612003] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rein/amr_control/amr_ws/src/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:202:56:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kreq\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[16.612161] (ydlidar_ros2_driver) StderrLine: {'line': b'  202 |   \x1b[01;35m\x1b[Kconst std::shared_ptr<std_srvs::srv::Empty::Request> req\x1b[m\x1b[K,\n'}
+[16.612310] (ydlidar_ros2_driver) StderrLine: {'line': b'      |   \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[16.612440] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rein/amr_control/amr_ws/src/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:203:51:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kresponse\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[16.612574] (ydlidar_ros2_driver) StderrLine: {'line': b'  203 |   \x1b[01;35m\x1b[Kstd::shared_ptr<std_srvs::srv::Empty::Response> response\x1b[m\x1b[K) -> bool\n'}
+[16.612703] (ydlidar_ros2_driver) StderrLine: {'line': b'      |   \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~\x1b[m\x1b[K\n'}
+[16.641080] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[16.653274] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[16.666531] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[16.680351] (-) TimerEvent: {}
+[16.780809] (-) TimerEvent: {}
+[16.881278] (-) TimerEvent: {}
+[16.904824] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[16.981445] (-) TimerEvent: {}
+[17.081894] (-) TimerEvent: {}
+[17.140889] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[17.182062] (-) TimerEvent: {}
+[17.282558] (-) TimerEvent: {}
+[17.363551] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  \n'}
+[17.375028] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  \n'}
+[17.376459] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  \n'}
+[17.377812] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  \n'}
+[17.379271] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  \n'}
+[17.380733] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  \n'}
+[17.381280] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_2D: /usr/include/pcl-1.12  \n'}
+[17.381813] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_GEOMETRY: /usr/include/pcl-1.12  \n'}
+[17.382611] (-) TimerEvent: {}
+[17.383237] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  \n'}
+[17.384872] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  \n'}
+[17.386715] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  \n'}
+[17.388172] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  \n'}
+[17.389810] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  \n'}
+[17.391434] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  \n'}
+[17.392978] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  \n'}
+[17.394581] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  \n'}
+[17.396237] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  \n'}
+[17.397716] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  \n'}
+[17.399560] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  \n'}
+[17.401474] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  \n'}
+[17.402719] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  \n'}
+[17.403085] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_MODELER: /usr/include/pcl-1.12  \n'}
+[17.404293] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  \n'}
+[17.405824] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  \n'}
+[17.407452] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  \n'}
+[17.464195] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.19 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[17.482981] (-) TimerEvent: {}
+[17.571405] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[17.575761] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[17.576095] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[17.583132] (-) TimerEvent: {}
+[17.683585] (-) TimerEvent: {}
+[17.784045] (-) TimerEvent: {}
+[17.884511] (-) TimerEvent: {}
+[17.984936] (-) TimerEvent: {}
+[18.066619] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system \n'}
+[18.067443] (ros2_laser_scan_merger) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:29 (find_package):\n'}
+[18.067738] (ros2_laser_scan_merger) StderrLine: {'line': b'  Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.\n'}
+[18.067884] (ros2_laser_scan_merger) StderrLine: {'line': b'  Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy\n'}
+[18.068013] (ros2_laser_scan_merger) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[18.068168] (ros2_laser_scan_merger) StderrLine: {'line': b'\n'}
+[18.068309] (ros2_laser_scan_merger) StderrLine: {'line': b'  CMake variable PCL_ROOT is set to:\n'}
+[18.068436] (ros2_laser_scan_merger) StderrLine: {'line': b'\n'}
+[18.068561] (ros2_laser_scan_merger) StderrLine: {'line': b'    /usr\n'}
+[18.068685] (ros2_laser_scan_merger) StderrLine: {'line': b'\n'}
+[18.068807] (ros2_laser_scan_merger) StderrLine: {'line': b'  For compatibility, CMake is ignoring the variable.\n'}
+[18.068934] (ros2_laser_scan_merger) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[18.069059] (ros2_laser_scan_merger) StderrLine: {'line': b'\x1b[0m\n'}
+[18.085098] (-) TimerEvent: {}
+[18.096986] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[18.185274] (-) TimerEvent: {}
+[18.228245] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[18.234710] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[18.235153] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger/include\n'}
+[18.235383] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[18.241240] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[18.241520] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[18.242613] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[18.244614] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[18.245902] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[18.252057] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[18.254160] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[18.255505] (ros2_laser_scan_merger) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[18.257279] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Configuring done\n'}
+[18.285430] (-) TimerEvent: {}
+[18.385937] (-) TimerEvent: {}
+[18.486455] (-) TimerEvent: {}
+[18.586896] (-) TimerEvent: {}
+[18.687371] (-) TimerEvent: {}
+[18.787829] (-) TimerEvent: {}
+[18.888334] (-) TimerEvent: {}
+[18.988773] (-) TimerEvent: {}
+[19.089300] (-) TimerEvent: {}
+[19.189960] (-) TimerEvent: {}
+[19.290432] (-) TimerEvent: {}
+[19.391080] (-) TimerEvent: {}
+[19.491567] (-) TimerEvent: {}
+[19.592315] (-) TimerEvent: {}
+[19.692776] (-) TimerEvent: {}
+[19.710325] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Generating done\n'}
+[19.745101] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Build files have been written to: /home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger\n'}
+[19.775083] (ros2_laser_scan_merger) CommandEnded: {'returncode': 0}
+[19.776638] (ros2_laser_scan_merger) JobProgress: {'identifier': 'ros2_laser_scan_merger', 'progress': 'build'}
+[19.778057] (ros2_laser_scan_merger) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger', '--', '-j16', '-l16'], 'cwd': '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[19.792933] (-) TimerEvent: {}
+[19.876148] (ros2_laser_scan_merger) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/ros2_laser_scan_merger.dir/src/main.cpp.o\x1b[0m\n'}
+[19.893096] (-) TimerEvent: {}
+[19.993558] (-) TimerEvent: {}
+[20.093998] (-) TimerEvent: {}
+[20.194513] (-) TimerEvent: {}
+[20.294986] (-) TimerEvent: {}
+[20.395448] (-) TimerEvent: {}
+[20.405889] (ydlidar_ros2_driver) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable ydlidar_ros2_driver_node\x1b[0m\n'}
+[20.495583] (-) TimerEvent: {}
+[20.596024] (-) TimerEvent: {}
+[20.696500] (-) TimerEvent: {}
+[20.796904] (-) TimerEvent: {}
+[20.897343] (-) TimerEvent: {}
+[20.997769] (-) TimerEvent: {}
+[21.098228] (-) TimerEvent: {}
+[21.198666] (-) TimerEvent: {}
+[21.299137] (-) TimerEvent: {}
+[21.399769] (-) TimerEvent: {}
+[21.500253] (-) TimerEvent: {}
+[21.600931] (-) TimerEvent: {}
+[21.701392] (-) TimerEvent: {}
+[21.801837] (-) TimerEvent: {}
+[21.902305] (-) TimerEvent: {}
+[22.002748] (-) TimerEvent: {}
+[22.103175] (-) TimerEvent: {}
+[22.203744] (-) TimerEvent: {}
+[22.304145] (-) TimerEvent: {}
+[22.330854] (ydlidar_ros2_driver) StdoutLine: {'line': b'[ 75%] Built target ydlidar_ros2_driver_node\n'}
+[22.404273] (-) TimerEvent: {}
+[22.504635] (-) TimerEvent: {}
+[22.605042] (-) TimerEvent: {}
+[22.705770] (-) TimerEvent: {}
+[22.806218] (-) TimerEvent: {}
+[22.906681] (-) TimerEvent: {}
+[23.000955] (ydlidar_ros2_driver) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable ydlidar_ros2_driver_client\x1b[0m\n'}
+[23.006778] (-) TimerEvent: {}
+[23.107217] (-) TimerEvent: {}
+[23.207660] (-) TimerEvent: {}
+[23.308100] (-) TimerEvent: {}
+[23.408498] (-) TimerEvent: {}
+[23.460870] (ydlidar_ros2_driver) StdoutLine: {'line': b'[100%] Built target ydlidar_ros2_driver_client\n'}
+[23.480645] (ydlidar_ros2_driver) CommandEnded: {'returncode': 0}
+[23.481375] (ydlidar_ros2_driver) JobProgress: {'identifier': 'ydlidar_ros2_driver', 'progress': 'install'}
+[23.481557] (ydlidar_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/rein/amr_control/amr_ws/build/ydlidar_ros2_driver'], 'cwd': '/home/rein/amr_control/amr_ws/build/ydlidar_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/ydlidar_ros2_driver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[23.498688] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[23.499158] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node\n'}
+[23.502971] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node" to ""\n'}
+[23.503226] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_client\n'}
+[23.507261] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_client" to ""\n'}
+[23.507581] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch\n'}
+[23.507723] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar.py\n'}
+[23.507852] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch_view.py\n'}
+[23.507977] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch.py\n'}
+[23.508082] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params\n'}
+[23.508251] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TG.yaml\n'}
+[23.508402] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G2.yaml\n'}
+[23.508539] (-) TimerEvent: {}
+[23.508758] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/ydlidar.yaml\n'}
+[23.508890] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G1.yaml\n'}
+[23.509042] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G4.yaml\n'}
+[23.509243] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/sdm15.yaml\n'}
+[23.509381] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4.yaml\n'}
+[23.509509] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/Tmini_rear.yaml\n'}
+[23.509617] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TEA.yaml\n'}
+[23.509753] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/GS2.yaml\n'}
+[23.509861] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G6.yaml\n'}
+[23.509974] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/Tmini.yaml\n'}
+[23.510149] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4-Pro.yaml\n'}
+[23.510301] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X3.yaml\n'}
+[23.510438] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/Tmini-Plus-SH.yaml\n'}
+[23.510604] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/Tmini_front.yaml\n'}
+[23.510743] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/GS5.yaml\n'}
+[23.510862] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X2.yaml\n'}
+[23.510984] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup\n'}
+[23.511093] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup/initenv.sh\n'}
+[23.511263] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config\n'}
+[23.511433] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config/ydlidar.rviz\n'}
+[23.511543] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/package_run_dependencies/ydlidar_ros2_driver\n'}
+[23.511688] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/parent_prefix_path/ydlidar_ros2_driver\n'}
+[23.511832] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.sh\n'}
+[23.511950] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.dsv\n'}
+[23.512092] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.sh\n'}
+[23.512263] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.dsv\n'}
+[23.512404] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.bash\n'}
+[23.512550] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.sh\n'}
+[23.512719] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.zsh\n'}
+[23.512886] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.dsv\n'}
+[23.513044] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv\n'}
+[23.513261] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/packages/ydlidar_ros2_driver\n'}
+[23.513473] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig.cmake\n'}
+[23.513623] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig-version.cmake\n'}
+[23.513777] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.xml\n'}
+[23.517021] (ydlidar_ros2_driver) CommandEnded: {'returncode': 0}
+[23.539948] (ydlidar_ros2_driver) JobEnded: {'identifier': 'ydlidar_ros2_driver', 'rc': 0}
+[23.608912] (-) TimerEvent: {}
+[23.709575] (-) TimerEvent: {}
+[23.810505] (-) TimerEvent: {}
+[23.911083] (-) TimerEvent: {}
+[24.011799] (-) TimerEvent: {}
+[24.112514] (-) TimerEvent: {}
+[24.213374] (-) TimerEvent: {}
+[24.314278] (-) TimerEvent: {}
+[24.415265] (-) TimerEvent: {}
+[24.516169] (-) TimerEvent: {}
+[24.616804] (-) TimerEvent: {}
+[24.717467] (-) TimerEvent: {}
+[24.818170] (-) TimerEvent: {}
+[24.918840] (-) TimerEvent: {}
+[25.019753] (-) TimerEvent: {}
+[25.120404] (-) TimerEvent: {}
+[25.221272] (-) TimerEvent: {}
+[25.322199] (-) TimerEvent: {}
+[25.422974] (-) TimerEvent: {}
+[25.523815] (-) TimerEvent: {}
+[25.624504] (-) TimerEvent: {}
+[25.725084] (-) TimerEvent: {}
+[25.825710] (-) TimerEvent: {}
+[25.926304] (-) TimerEvent: {}
+[26.026875] (-) TimerEvent: {}
+[26.127535] (-) TimerEvent: {}
+[26.228305] (-) TimerEvent: {}
+[26.328879] (-) TimerEvent: {}
+[26.429640] (-) TimerEvent: {}
+[26.530488] (-) TimerEvent: {}
+[26.631318] (-) TimerEvent: {}
+[26.732172] (-) TimerEvent: {}
+[26.832816] (-) TimerEvent: {}
+[26.933412] (-) TimerEvent: {}
+[27.033970] (-) TimerEvent: {}
+[27.134579] (-) TimerEvent: {}
+[27.235149] (-) TimerEvent: {}
+[27.335878] (-) TimerEvent: {}
+[27.436629] (-) TimerEvent: {}
+[27.537070] (-) TimerEvent: {}
+[27.637537] (-) TimerEvent: {}
+[27.737970] (-) TimerEvent: {}
+[27.838426] (-) TimerEvent: {}
+[27.938856] (-) TimerEvent: {}
+[28.039309] (-) TimerEvent: {}
+[28.139693] (-) TimerEvent: {}
+[28.240137] (-) TimerEvent: {}
+[28.340555] (-) TimerEvent: {}
+[28.440972] (-) TimerEvent: {}
+[28.541382] (-) TimerEvent: {}
+[28.641815] (-) TimerEvent: {}
+[28.742437] (-) TimerEvent: {}
+[28.842879] (-) TimerEvent: {}
+[28.943347] (-) TimerEvent: {}
+[29.043779] (-) TimerEvent: {}
+[29.144208] (-) TimerEvent: {}
+[29.244643] (-) TimerEvent: {}
+[29.345193] (-) TimerEvent: {}
+[29.445630] (-) TimerEvent: {}
+[29.546080] (-) TimerEvent: {}
+[29.646545] (-) TimerEvent: {}
+[29.746984] (-) TimerEvent: {}
+[29.847451] (-) TimerEvent: {}
+[29.947890] (-) TimerEvent: {}
+[30.048364] (-) TimerEvent: {}
+[30.148802] (-) TimerEvent: {}
+[30.249244] (-) TimerEvent: {}
+[30.349681] (-) TimerEvent: {}
+[30.450144] (-) TimerEvent: {}
+[30.550571] (-) TimerEvent: {}
+[30.651015] (-) TimerEvent: {}
+[30.751479] (-) TimerEvent: {}
+[30.851912] (-) TimerEvent: {}
+[30.952375] (-) TimerEvent: {}
+[31.052812] (-) TimerEvent: {}
+[31.153266] (-) TimerEvent: {}
+[31.168691] (ros2_laser_scan_merger) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger/src/main.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid scanMerger::update_point_cloud_rgb()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[31.168986] (ros2_laser_scan_merger) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger/src/main.cpp:76:57:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<float>::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[31.169177] (ros2_laser_scan_merger) StderrLine: {'line': b'   76 |       for (float i = temp_min_; i <= temp_max_ && \x1b[01;35m\x1b[Kcount < laser1_->ranges.size()\x1b[m\x1b[K;\n'}
+[31.169326] (ros2_laser_scan_merger) StderrLine: {'line': b'      |                                                   \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[31.170238] (ros2_laser_scan_merger) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger/src/main.cpp:150:57:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<float>::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[31.170486] (ros2_laser_scan_merger) StderrLine: {'line': b'  150 |       for (float i = temp_min_; i <= temp_max_ && \x1b[01;35m\x1b[Kcount < laser2_->ranges.size()\x1b[m\x1b[K;\n'}
+[31.170631] (ros2_laser_scan_merger) StderrLine: {'line': b'      |                                                   \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[31.253613] (-) TimerEvent: {}
+[31.354072] (-) TimerEvent: {}
+[31.454535] (-) TimerEvent: {}
+[31.554964] (-) TimerEvent: {}
+[31.655426] (-) TimerEvent: {}
+[31.755847] (-) TimerEvent: {}
+[31.856304] (-) TimerEvent: {}
+[31.956731] (-) TimerEvent: {}
+[32.057188] (-) TimerEvent: {}
+[32.157574] (-) TimerEvent: {}
+[32.257961] (-) TimerEvent: {}
+[32.358410] (-) TimerEvent: {}
+[32.458836] (-) TimerEvent: {}
+[32.559268] (-) TimerEvent: {}
+[32.659705] (-) TimerEvent: {}
+[32.760152] (-) TimerEvent: {}
+[32.860588] (-) TimerEvent: {}
+[32.961022] (-) TimerEvent: {}
+[33.061494] (-) TimerEvent: {}
+[33.161927] (-) TimerEvent: {}
+[33.262380] (-) TimerEvent: {}
+[33.362809] (-) TimerEvent: {}
+[33.463243] (-) TimerEvent: {}
+[33.563675] (-) TimerEvent: {}
+[33.664100] (-) TimerEvent: {}
+[33.764553] (-) TimerEvent: {}
+[33.864974] (-) TimerEvent: {}
+[33.965389] (-) TimerEvent: {}
+[34.065780] (-) TimerEvent: {}
+[34.166184] (-) TimerEvent: {}
+[34.266566] (-) TimerEvent: {}
+[34.366947] (-) TimerEvent: {}
+[34.467543] (-) TimerEvent: {}
+[34.567905] (-) TimerEvent: {}
+[34.668264] (-) TimerEvent: {}
+[34.768623] (-) TimerEvent: {}
+[34.868963] (-) TimerEvent: {}
+[34.969332] (-) TimerEvent: {}
+[35.069678] (-) TimerEvent: {}
+[35.170018] (-) TimerEvent: {}
+[35.270388] (-) TimerEvent: {}
+[35.370738] (-) TimerEvent: {}
+[35.471102] (-) TimerEvent: {}
+[35.571480] (-) TimerEvent: {}
+[35.671827] (-) TimerEvent: {}
+[35.772196] (-) TimerEvent: {}
+[35.872544] (-) TimerEvent: {}
+[35.972894] (-) TimerEvent: {}
+[36.073238] (-) TimerEvent: {}
+[36.173577] (-) TimerEvent: {}
+[36.273921] (-) TimerEvent: {}
+[36.374287] (-) TimerEvent: {}
+[36.474638] (-) TimerEvent: {}
+[36.574988] (-) TimerEvent: {}
+[36.675366] (-) TimerEvent: {}
+[36.775710] (-) TimerEvent: {}
+[36.876055] (-) TimerEvent: {}
+[36.976453] (-) TimerEvent: {}
+[37.076822] (-) TimerEvent: {}
+[37.177189] (-) TimerEvent: {}
+[37.277546] (-) TimerEvent: {}
+[37.356633] (ros2_laser_scan_merger) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable ros2_laser_scan_merger\x1b[0m\n'}
+[37.377694] (-) TimerEvent: {}
+[37.478092] (-) TimerEvent: {}
+[37.578548] (-) TimerEvent: {}
+[37.678962] (-) TimerEvent: {}
+[37.779420] (-) TimerEvent: {}
+[37.879812] (-) TimerEvent: {}
+[37.980334] (-) TimerEvent: {}
+[38.080909] (-) TimerEvent: {}
+[38.181447] (-) TimerEvent: {}
+[38.282127] (-) TimerEvent: {}
+[38.382701] (-) TimerEvent: {}
+[38.483292] (-) TimerEvent: {}
+[38.583842] (-) TimerEvent: {}
+[38.684455] (-) TimerEvent: {}
+[38.784986] (-) TimerEvent: {}
+[38.885416] (-) TimerEvent: {}
+[38.985829] (-) TimerEvent: {}
+[39.086252] (-) TimerEvent: {}
+[39.186648] (-) TimerEvent: {}
+[39.287194] (-) TimerEvent: {}
+[39.387741] (-) TimerEvent: {}
+[39.488265] (-) TimerEvent: {}
+[39.589169] (-) TimerEvent: {}
+[39.690053] (-) TimerEvent: {}
+[39.790949] (-) TimerEvent: {}
+[39.891621] (-) TimerEvent: {}
+[39.992423] (-) TimerEvent: {}
+[40.093274] (-) TimerEvent: {}
+[40.193904] (-) TimerEvent: {}
+[40.294792] (-) TimerEvent: {}
+[40.395510] (-) TimerEvent: {}
+[40.496169] (-) TimerEvent: {}
+[40.596772] (-) TimerEvent: {}
+[40.697383] (-) TimerEvent: {}
+[40.798202] (-) TimerEvent: {}
+[40.898966] (-) TimerEvent: {}
+[40.999686] (-) TimerEvent: {}
+[41.100244] (-) TimerEvent: {}
+[41.200803] (-) TimerEvent: {}
+[41.301434] (-) TimerEvent: {}
+[41.322763] (ros2_laser_scan_merger) StdoutLine: {'line': b'[100%] Built target ros2_laser_scan_merger\n'}
+[41.345992] (ros2_laser_scan_merger) CommandEnded: {'returncode': 0}
+[41.347612] (ros2_laser_scan_merger) JobProgress: {'identifier': 'ros2_laser_scan_merger', 'progress': 'install'}
+[41.348887] (ros2_laser_scan_merger) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger'], 'cwd': '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rein'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rein'), ('OLDPWD', '/home/rein'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1608'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rein'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rein'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:@/tmp/.ICE-unix/1549,unix/rein-ASUS-TUF-Gaming-A15-FA506II-FX506II:/tmp/.ICE-unix/1549'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7f809d4e_141d_4ca1_9f9c_45aeba690bff'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.T10JQ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.122'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[41.363099] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[41.363527] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/launch\n'}
+[41.363689] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/launch/visualize_merge_2_scan.launch.py\n'}
+[41.363902] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/launch/merge_2_scan.launch.py\n'}
+[41.364060] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/config\n'}
+[41.364317] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/config/amrbringup launch.py\n'}
+[41.364459] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/config/params.yaml\n'}
+[41.364662] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/rviz\n'}
+[41.364807] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/rviz/ros2_laser_scan_merge.rviz\n'}
+[41.365158] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/lib/ros2_laser_scan_merger/ros2_laser_scan_merger\n'}
+[41.372472] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Set runtime path of "/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/lib/ros2_laser_scan_merger/ros2_laser_scan_merger" to ""\n'}
+[41.372872] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ament_index/resource_index/package_run_dependencies/ros2_laser_scan_merger\n'}
+[41.373123] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ament_index/resource_index/parent_prefix_path/ros2_laser_scan_merger\n'}
+[41.373383] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/ament_prefix_path.sh\n'}
+[41.373598] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/ament_prefix_path.dsv\n'}
+[41.373897] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/path.sh\n'}
+[41.374167] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/path.dsv\n'}
+[41.374401] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.bash\n'}
+[41.374687] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.sh\n'}
+[41.374953] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.zsh\n'}
+[41.375168] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.dsv\n'}
+[41.375399] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.dsv\n'}
+[41.375702] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ament_index/resource_index/packages/ros2_laser_scan_merger\n'}
+[41.376041] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/cmake/ros2_laser_scan_mergerConfig.cmake\n'}
+[41.376269] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/cmake/ros2_laser_scan_mergerConfig-version.cmake\n'}
+[41.376506] (ros2_laser_scan_merger) StdoutLine: {'line': b'-- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.xml\n'}
+[41.380754] (ros2_laser_scan_merger) CommandEnded: {'returncode': 0}
+[41.402486] (-) TimerEvent: {}
+[41.408379] (ros2_laser_scan_merger) JobEnded: {'identifier': 'ros2_laser_scan_merger', 'rc': 0}
+[41.410284] (-) EventReactorShutdown: {}

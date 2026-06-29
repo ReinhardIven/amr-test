@@ -1,0 +1,82 @@
+[3.063s] Invoking command in '/home/rein/amr_control/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/opt/ros/humble /usr/bin/cmake /home/rein/amr_control/amr_ws/src/ydlidar_ros2_driver -DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/install/ydlidar_ros2_driver
+[3.485s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.158s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[7.652s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[11.798s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[12.519s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[15.141s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[18.249s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[21.286s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[24.634s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[24.661s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[25.637s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[25.988s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[26.059s] -- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)
+[26.156s] -- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)
+[26.256s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[26.625s] -- Added test 'copyright' to check source files copyright and LICENSE
+[26.636s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[26.637s] -- Configured cppcheck include dirs: /home/rein/amr_control/amr_ws/src/ydlidar_ros2_driver/src
+[26.637s] -- Configured cppcheck exclude dirs and/or files: 
+[26.656s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[26.656s] -- Configured cpplint exclude dirs and/or files: 
+[26.657s] -- Added test 'flake8' to check Python code syntax and style conventions
+[26.661s] -- Added test 'lint_cmake' to check CMake code style
+[26.664s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[26.676s] -- Added test 'uncrustify' to check C / C++ code style
+[26.676s] -- Configured uncrustify additional arguments: 
+[26.677s] -- Added test 'xmllint' to check XML markup files
+[26.700s] -- Configuring done
+[26.896s] -- Generating done
+[26.913s] -- Build files have been written to: /home/rein/amr_control/build/ydlidar_ros2_driver
+[26.924s] Invoked command in '/home/rein/amr_control/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/opt/ros/humble /usr/bin/cmake /home/rein/amr_control/amr_ws/src/ydlidar_ros2_driver -DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/install/ydlidar_ros2_driver
+[26.926s] Invoking command in '/home/rein/amr_control/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/ydlidar_ros2_driver -- -j16 -l16
+[27.036s] [35m[1mConsolidate compiler generated dependencies of target ydlidar_ros2_driver_node[0m
+[27.036s] [35m[1mConsolidate compiler generated dependencies of target ydlidar_ros2_driver_client[0m
+[27.073s] [ 50%] Built target ydlidar_ros2_driver_node
+[27.078s] [100%] Built target ydlidar_ros2_driver_client
+[27.104s] Invoked command in '/home/rein/amr_control/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/ydlidar_ros2_driver -- -j16 -l16
+[27.106s] Invoking command in '/home/rein/amr_control/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/ydlidar_ros2_driver
+[27.119s] -- Install configuration: ""
+[27.119s] -- Execute custom install script
+[27.119s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node
+[27.119s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_client
+[27.119s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar.py
+[27.120s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch.py
+[27.120s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch_view.py
+[27.120s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G1.yaml
+[27.120s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G2.yaml
+[27.120s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G4.yaml
+[27.121s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G6.yaml
+[27.121s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/GS2.yaml
+[27.121s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/GS5.yaml
+[27.121s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TEA.yaml
+[27.122s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TG.yaml
+[27.122s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/Tmini-Plus-SH.yaml
+[27.122s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/Tmini.yaml
+[27.122s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/Tmini_front.yaml
+[27.123s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/Tmini_rear.yaml
+[27.123s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X2.yaml
+[27.123s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X3.yaml
+[27.123s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4-Pro.yaml
+[27.123s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4.yaml
+[27.124s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/sdm15.yaml
+[27.124s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/ydlidar.yaml
+[27.124s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup/initenv.sh
+[27.124s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config/ydlidar.rviz
+[27.124s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ament_index/resource_index/package_run_dependencies/ydlidar_ros2_driver
+[27.124s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ament_index/resource_index/parent_prefix_path/ydlidar_ros2_driver
+[27.125s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.sh
+[27.125s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.dsv
+[27.125s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.sh
+[27.125s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.dsv
+[27.125s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.bash
+[27.125s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.sh
+[27.125s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.zsh
+[27.126s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.dsv
+[27.126s] -- Symlinking: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv
+[27.133s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ament_index/resource_index/packages/ydlidar_ros2_driver
+[27.134s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig.cmake
+[27.134s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig-version.cmake
+[27.134s] -- Up-to-date symlink: /home/rein/amr_control/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.xml
+[27.138s] Invoked command in '/home/rein/amr_control/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/ydlidar_ros2_driver

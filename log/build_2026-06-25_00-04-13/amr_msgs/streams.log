@@ -1,0 +1,21 @@
+[0.057s] Invoking command in '/home/rein/amr_control/build/amr_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/amr_msgs -- -j16 -l16
+[0.486s] Invoked command in '/home/rein/amr_control/build/amr_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/amr_msgs -- -j16 -l16
+[0.487s] Invoking command in '/home/rein/amr_control/build/amr_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/amr_msgs
+[0.513s] -- Install configuration: ""
+[0.514s] -- Execute custom install script
+[0.514s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_msgs/share/ament_index/resource_index/package_run_dependencies/amr_msgs
+[0.514s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_msgs/share/ament_index/resource_index/parent_prefix_path/amr_msgs
+[0.514s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_msgs/share/amr_msgs/environment/ament_prefix_path.sh
+[0.514s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_msgs/share/amr_msgs/environment/ament_prefix_path.dsv
+[0.514s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_msgs/share/amr_msgs/environment/path.sh
+[0.514s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_msgs/share/amr_msgs/environment/path.dsv
+[0.514s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_msgs/share/amr_msgs/local_setup.bash
+[0.514s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_msgs/share/amr_msgs/local_setup.sh
+[0.514s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_msgs/share/amr_msgs/local_setup.zsh
+[0.514s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_msgs/share/amr_msgs/local_setup.dsv
+[0.515s] -- Symlinking: /home/rein/amr_control/install/amr_msgs/share/amr_msgs/package.dsv
+[0.522s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_msgs/share/ament_index/resource_index/packages/amr_msgs
+[0.522s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_msgs/share/amr_msgs/cmake/amr_msgsConfig.cmake
+[0.522s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_msgs/share/amr_msgs/cmake/amr_msgsConfig-version.cmake
+[0.523s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_msgs/share/amr_msgs/package.xml
+[0.586s] Invoked command in '/home/rein/amr_control/build/amr_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/amr_msgs

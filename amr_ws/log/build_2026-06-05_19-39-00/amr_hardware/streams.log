@@ -1,0 +1,61 @@
+[0.122s] Invoking command in '/home/rein/amr_control/amr_ws/build/amr_hardware': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rein/amr_control/amr_ws/src/amr_hardware -DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/amr_ws/install/amr_hardware
+[2.872s] -- The C compiler identification is GNU 11.4.0
+[4.213s] -- The CXX compiler identification is GNU 11.4.0
+[4.440s] -- Detecting C compiler ABI info
+[4.875s] -- Detecting C compiler ABI info - done
+[4.886s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.887s] -- Detecting C compile features
+[5.041s] -- Detecting C compile features - done
+[5.050s] -- Detecting CXX compiler ABI info
+[5.284s] -- Detecting CXX compiler ABI info - done
+[5.316s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[5.317s] -- Detecting CXX compile features
+[5.319s] -- Detecting CXX compile features - done
+[5.407s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.796s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[6.215s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[6.552s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[6.585s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[6.674s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[6.799s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.911s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[7.282s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[7.295s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[7.913s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[8.035s] -- Found FastRTPS: /opt/ros/humble/include  
+[8.104s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[8.174s] -- Looking for pthread.h
+[8.430s] -- Looking for pthread.h - found
+[8.431s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[8.592s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[8.594s] -- Found Threads: TRUE  
+[8.844s] -- Found rclpy: 3.3.21 (/opt/ros/humble/share/rclpy/cmake)
+[8.854s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[8.916s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[8.996s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[9.128s] -- Added test 'lint_cmake' to check CMake code style
+[9.130s] -- Added test 'xmllint' to check XML markup files
+[9.131s] -- Configuring done
+[9.139s] -- Generating done
+[9.142s] -- Build files have been written to: /home/rein/amr_control/amr_ws/build/amr_hardware
+[9.155s] Invoked command in '/home/rein/amr_control/amr_ws/build/amr_hardware' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rein/amr_control/amr_ws/src/amr_hardware -DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/amr_ws/install/amr_hardware
+[9.158s] Invoking command in '/home/rein/amr_control/amr_ws/build/amr_hardware': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/amr_ws/build/amr_hardware -- -j16 -l16
+[9.237s] Invoked command in '/home/rein/amr_control/amr_ws/build/amr_hardware' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/amr_ws/build/amr_hardware -- -j16 -l16
+[9.239s] Invoking command in '/home/rein/amr_control/amr_ws/build/amr_hardware': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/amr_ws/build/amr_hardware
+[9.249s] -- Install configuration: ""
+[9.249s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/ament_index/resource_index/package_run_dependencies/amr_hardware
+[9.250s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/ament_index/resource_index/parent_prefix_path/amr_hardware
+[9.250s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/environment/ament_prefix_path.sh
+[9.251s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/environment/ament_prefix_path.dsv
+[9.251s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/environment/path.sh
+[9.251s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/environment/path.dsv
+[9.251s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/local_setup.bash
+[9.252s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/local_setup.sh
+[9.252s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/local_setup.zsh
+[9.252s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/local_setup.dsv
+[9.253s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/package.dsv
+[9.253s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/ament_index/resource_index/packages/amr_hardware
+[9.253s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/cmake/amr_hardwareConfig.cmake
+[9.254s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/cmake/amr_hardwareConfig-version.cmake
+[9.254s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_hardware/share/amr_hardware/package.xml
+[9.258s] Invoked command in '/home/rein/amr_control/amr_ws/build/amr_hardware' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/amr_ws/build/amr_hardware

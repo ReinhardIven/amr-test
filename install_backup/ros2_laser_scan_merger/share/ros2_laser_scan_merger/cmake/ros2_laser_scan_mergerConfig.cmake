@@ -1,0 +1,1 @@
+/home/rein/amr_control/build/ros2_laser_scan_merger/ament_cmake_core/ros2_laser_scan_mergerConfig.cmake

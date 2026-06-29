@@ -1,0 +1,1 @@
+/home/rein/amr_control/build/amr_msgs/ament_cmake_core/amr_msgsConfig-version.cmake

@@ -1,0 +1,21 @@
+[0.640s] Invoking command in '/home/rein/amr_control/build/amr_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/amr_navigation -- -j16 -l16
+[2.353s] Invoked command in '/home/rein/amr_control/build/amr_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/amr_navigation -- -j16 -l16
+[2.433s] Invoking command in '/home/rein/amr_control/build/amr_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/amr_navigation
+[2.458s] -- Install configuration: ""
+[2.458s] -- Execute custom install script
+[2.463s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/ament_index/resource_index/package_run_dependencies/amr_navigation
+[2.465s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/ament_index/resource_index/parent_prefix_path/amr_navigation
+[2.476s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/environment/ament_prefix_path.sh
+[2.499s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/environment/ament_prefix_path.dsv
+[2.505s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/environment/path.sh
+[2.506s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/environment/path.dsv
+[2.512s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/local_setup.bash
+[2.513s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/local_setup.sh
+[2.519s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/local_setup.zsh
+[2.524s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/local_setup.dsv
+[2.525s] -- Symlinking: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/package.dsv
+[2.550s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/ament_index/resource_index/packages/amr_navigation
+[2.555s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/cmake/amr_navigationConfig.cmake
+[2.555s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/cmake/amr_navigationConfig-version.cmake
+[2.556s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_navigation/share/amr_navigation/package.xml
+[3.421s] Invoked command in '/home/rein/amr_control/build/amr_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/amr_navigation

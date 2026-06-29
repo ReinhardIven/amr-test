@@ -1,0 +1,20 @@
+[0.371s] Invoking command in '/home/rein/amr_control/amr_ws/build/amr_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/amr_ws/install/amr_odom:/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/amr_ws/build/amr_msgs -- -j16 -l16
+[2.045s] Invoked command in '/home/rein/amr_control/amr_ws/build/amr_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/amr_ws/install/amr_odom:/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/amr_ws/build/amr_msgs -- -j16 -l16
+[2.078s] Invoking command in '/home/rein/amr_control/amr_ws/build/amr_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/amr_ws/install/amr_odom:/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/amr_ws/build/amr_msgs
+[3.503s] -- Install configuration: ""
+[3.505s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_msgs/share/ament_index/resource_index/package_run_dependencies/amr_msgs
+[3.505s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_msgs/share/ament_index/resource_index/parent_prefix_path/amr_msgs
+[3.505s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/environment/ament_prefix_path.sh
+[3.506s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/environment/ament_prefix_path.dsv
+[3.506s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/environment/path.sh
+[3.506s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/environment/path.dsv
+[3.506s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/local_setup.bash
+[3.506s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/local_setup.sh
+[3.507s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/local_setup.zsh
+[3.507s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/local_setup.dsv
+[3.507s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/package.dsv
+[3.507s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_msgs/share/ament_index/resource_index/packages/amr_msgs
+[3.507s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/cmake/amr_msgsConfig.cmake
+[3.507s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/cmake/amr_msgsConfig-version.cmake
+[3.508s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_msgs/share/amr_msgs/package.xml
+[3.624s] Invoked command in '/home/rein/amr_control/amr_ws/build/amr_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/amr_ws/install/amr_odom:/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/amr_ws/build/amr_msgs

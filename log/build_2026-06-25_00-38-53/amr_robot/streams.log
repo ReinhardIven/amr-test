@@ -1,0 +1,45 @@
+[0.446s] Invoking command in '/home/rein/amr_control/build/amr_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/home/rein/amr_control/amr_ws/install/amr_odom:/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/amr_robot -- -j16 -l16
+[0.531s] Invoked command in '/home/rein/amr_control/build/amr_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/home/rein/amr_control/amr_ws/install/amr_odom:/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/build/amr_robot -- -j16 -l16
+[0.533s] Invoking command in '/home/rein/amr_control/build/amr_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/home/rein/amr_control/amr_ws/install/amr_odom:/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/amr_robot
+[0.537s] -- Install configuration: ""
+[0.537s] -- Execute custom install script
+[0.537s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/urdf/Assembly_Autonomous Mobile Robot v2.csv
+[0.537s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/urdf/Assembly_Autonomous Mobile Robot v2.urdf
+[0.538s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/urdf/__pycache__/amr_launch.cpython-310.pyc
+[0.538s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/urdf/amr_launch_urdf.py
+[0.538s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/urdf/payload_500kg.urdf
+[0.538s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/meshes/base_link.stl
+[0.538s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/meshes/caster_fl_link.stl
+[0.538s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/meshes/caster_fr_link.stl
+[0.539s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/meshes/caster_rl_link.stl
+[0.539s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/meshes/caster_rr_link.stl
+[0.539s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/meshes/left_wheel_link.stl
+[0.539s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/meshes/lidar1_link.stl
+[0.539s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/meshes/lidar2_link.stl
+[0.539s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/meshes/right_wheel_link.stl
+[0.539s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/meshes/rocker_left_link.stl
+[0.539s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/meshes/rocker_right_link.stl
+[0.539s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/launch/display.launch
+[0.540s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/launch/display.launch.py
+[0.540s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/launch/gazebo.launch
+[0.540s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/launch/gazebo.launch.py
+[0.540s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/launch/gazebo.launch.py.save
+[0.540s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/launch/gazebo.launch.py.save.1
+[0.540s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/config/joint_names_Assembly_Autonomous Mobile Robot v2.yaml
+[0.541s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/lib/amr_robot/pid_dob_controller.py
+[0.541s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/ament_index/resource_index/package_run_dependencies/amr_robot
+[0.541s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/ament_index/resource_index/parent_prefix_path/amr_robot
+[0.541s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/environment/ament_prefix_path.sh
+[0.541s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/environment/ament_prefix_path.dsv
+[0.541s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/environment/path.sh
+[0.541s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/environment/path.dsv
+[0.542s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/local_setup.bash
+[0.542s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/local_setup.sh
+[0.542s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/local_setup.zsh
+[0.542s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/local_setup.dsv
+[0.542s] -- Symlinking: /home/rein/amr_control/install/amr_robot/share/amr_robot/package.dsv
+[0.554s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/ament_index/resource_index/packages/amr_robot
+[0.554s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/cmake/amr_robotConfig.cmake
+[0.554s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/cmake/amr_robotConfig-version.cmake
+[0.554s] -- Up-to-date symlink: /home/rein/amr_control/install/amr_robot/share/amr_robot/package.xml
+[0.838s] Invoked command in '/home/rein/amr_control/build/amr_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rein/amr_control/install/amr_odom:/home/rein/amr_control/amr_ws/install/amr_odom:/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/build/amr_robot

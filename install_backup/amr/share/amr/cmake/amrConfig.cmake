@@ -1,0 +1,1 @@
+/home/rein/amr_control/build/amr/ament_cmake_core/amrConfig.cmake

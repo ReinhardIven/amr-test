@@ -1,0 +1,1 @@
+/home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger/launch/merge_2_scan.launch.py

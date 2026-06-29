@@ -1,0 +1,15 @@
+/home/rein/amr_control/install/amr_msgs/share/ament_index/resource_index/package_run_dependencies/amr_msgs
+/home/rein/amr_control/install/amr_msgs/share/ament_index/resource_index/parent_prefix_path/amr_msgs
+/home/rein/amr_control/install/amr_msgs/share/amr_msgs/environment/ament_prefix_path.sh
+/home/rein/amr_control/install/amr_msgs/share/amr_msgs/environment/ament_prefix_path.dsv
+/home/rein/amr_control/install/amr_msgs/share/amr_msgs/environment/path.sh
+/home/rein/amr_control/install/amr_msgs/share/amr_msgs/environment/path.dsv
+/home/rein/amr_control/install/amr_msgs/share/amr_msgs/local_setup.bash
+/home/rein/amr_control/install/amr_msgs/share/amr_msgs/local_setup.sh
+/home/rein/amr_control/install/amr_msgs/share/amr_msgs/local_setup.zsh
+/home/rein/amr_control/install/amr_msgs/share/amr_msgs/local_setup.dsv
+/home/rein/amr_control/install/amr_msgs/share/amr_msgs/package.dsv
+/home/rein/amr_control/install/amr_msgs/share/ament_index/resource_index/packages/amr_msgs
+/home/rein/amr_control/install/amr_msgs/share/amr_msgs/cmake/amr_msgsConfig.cmake
+/home/rein/amr_control/install/amr_msgs/share/amr_msgs/cmake/amr_msgsConfig-version.cmake
+/home/rein/amr_control/install/amr_msgs/share/amr_msgs/package.xml

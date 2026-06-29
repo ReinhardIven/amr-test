@@ -1,0 +1,150 @@
+[0.514s] Invoking command in '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger -DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger
+[2.804s] -- The C compiler identification is GNU 11.4.0
+[4.139s] -- The CXX compiler identification is GNU 11.4.0
+[4.370s] -- Detecting C compiler ABI info
+[4.801s] -- Detecting C compiler ABI info - done
+[4.813s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.814s] -- Detecting C compile features
+[4.974s] -- Detecting C compile features - done
+[4.983s] -- Detecting CXX compiler ABI info
+[5.218s] -- Detecting CXX compiler ABI info - done
+[5.249s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[5.250s] -- Detecting CXX compile features
+[5.251s] -- Detecting CXX compile features - done
+[5.340s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.731s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[6.146s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[6.484s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[6.517s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[6.606s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[6.730s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.843s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[7.213s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[7.227s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[7.845s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[7.966s] -- Found FastRTPS: /opt/ros/humble/include  
+[8.032s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[8.106s] -- Looking for pthread.h
+[8.374s] -- Looking for pthread.h - found
+[8.375s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[8.523s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[8.526s] -- Found Threads: TRUE  
+[8.786s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[8.838s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[9.064s] -- Checking for module 'eigen3'
+[9.139s] --   Found eigen3, version 3.4.0
+[9.448s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[9.449s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[9.913s] -- Checking for module 'flann'
+[9.999s] --   Found flann, version 1.9.1
+[10.135s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[10.135s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[15.835s] -- Checking for module 'libusb-1.0'
+[15.944s] --   Found libusb-1.0, version 1.0.25
+[16.057s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[16.061s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[16.240s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[16.493s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[16.506s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[16.519s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[16.757s] -- Found Qhull version 8.0.2
+[16.993s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[17.216s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[17.227s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[17.229s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[17.230s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[17.232s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[17.233s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[17.233s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[17.234s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[17.235s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[17.237s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[17.239s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[17.240s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[17.242s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[17.244s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[17.245s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[17.247s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[17.249s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[17.250s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[17.252s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[17.254s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[17.255s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[17.255s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[17.257s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[17.258s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[17.260s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[17.317s] -- Found tf2_geometry_msgs: 0.25.19 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[17.424s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[17.428s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[17.428s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[17.919s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system 
+[17.920s] [33mCMake Warning (dev) at CMakeLists.txt:29 (find_package):
+[17.920s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[17.920s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[17.920s]   command to set the policy and suppress this warning.
+[17.920s] 
+[17.921s]   CMake variable PCL_ROOT is set to:
+[17.921s] 
+[17.921s]     /usr
+[17.921s] 
+[17.921s]   For compatibility, CMake is ignoring the variable.
+[17.921s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[17.921s] [0m
+[17.949s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[18.081s] -- Added test 'copyright' to check source files copyright and LICENSE
+[18.087s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[18.087s] -- Configured cppcheck include dirs: /home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger/include
+[18.088s] -- Configured cppcheck exclude dirs and/or files: 
+[18.094s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[18.094s] -- Configured cpplint exclude dirs and/or files: 
+[18.095s] -- Added test 'flake8' to check Python code syntax and style conventions
+[18.097s] -- Added test 'lint_cmake' to check CMake code style
+[18.098s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[18.104s] -- Added test 'uncrustify' to check C / C++ code style
+[18.106s] -- Configured uncrustify additional arguments: 
+[18.108s] -- Added test 'xmllint' to check XML markup files
+[18.110s] -- Configuring done
+[19.563s] -- Generating done
+[19.597s] -- Build files have been written to: /home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger
+[19.628s] Invoked command in '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger -DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger
+[19.630s] Invoking command in '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger -- -j16 -l16
+[19.728s] [ 50%] [32mBuilding CXX object CMakeFiles/ros2_laser_scan_merger.dir/src/main.cpp.o[0m
+[31.021s] [01m[K/home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger/src/main.cpp:[m[K In member function ‘[01m[Kvoid scanMerger::update_point_cloud_rgb()[m[K’:
+[31.021s] [01m[K/home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger/src/main.cpp:76:57:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<float>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[31.021s]    76 |       for (float i = temp_min_; i <= temp_max_ && [01;35m[Kcount < laser1_->ranges.size()[m[K;
+[31.022s]       |                                                   [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[31.023s] [01m[K/home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger/src/main.cpp:150:57:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<float>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[31.023s]   150 |       for (float i = temp_min_; i <= temp_max_ && [01;35m[Kcount < laser2_->ranges.size()[m[K;
+[31.023s]       |                                                   [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[37.209s] [100%] [32m[1mLinking CXX executable ros2_laser_scan_merger[0m
+[41.175s] [100%] Built target ros2_laser_scan_merger
+[41.199s] Invoked command in '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger -- -j16 -l16
+[41.203s] Invoking command in '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger
+[41.216s] -- Install configuration: ""
+[41.216s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/launch
+[41.216s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/launch/visualize_merge_2_scan.launch.py
+[41.216s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/launch/merge_2_scan.launch.py
+[41.216s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/config
+[41.217s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/config/amrbringup launch.py
+[41.217s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/config/params.yaml
+[41.217s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/rviz
+[41.217s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/rviz/ros2_laser_scan_merge.rviz
+[41.217s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/lib/ros2_laser_scan_merger/ros2_laser_scan_merger
+[41.225s] -- Set runtime path of "/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/lib/ros2_laser_scan_merger/ros2_laser_scan_merger" to ""
+[41.225s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ament_index/resource_index/package_run_dependencies/ros2_laser_scan_merger
+[41.225s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ament_index/resource_index/parent_prefix_path/ros2_laser_scan_merger
+[41.226s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/ament_prefix_path.sh
+[41.226s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/ament_prefix_path.dsv
+[41.226s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/path.sh
+[41.226s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/environment/path.dsv
+[41.227s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.bash
+[41.227s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.sh
+[41.227s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.zsh
+[41.227s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/local_setup.dsv
+[41.228s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.dsv
+[41.228s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ament_index/resource_index/packages/ros2_laser_scan_merger
+[41.228s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/cmake/ros2_laser_scan_mergerConfig.cmake
+[41.228s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/cmake/ros2_laser_scan_mergerConfig-version.cmake
+[41.229s] -- Installing: /home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.xml
+[41.233s] Invoked command in '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger

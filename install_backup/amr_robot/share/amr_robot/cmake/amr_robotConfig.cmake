@@ -1,0 +1,1 @@
+/home/rein/amr_control/build/amr_robot/ament_cmake_core/amr_robotConfig.cmake

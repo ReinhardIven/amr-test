@@ -1,0 +1,15 @@
+/home/rein/amr_control/amr_ws/install/amr_bringup/share/ament_index/resource_index/package_run_dependencies/amr_bringup
+/home/rein/amr_control/amr_ws/install/amr_bringup/share/ament_index/resource_index/parent_prefix_path/amr_bringup
+/home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/environment/ament_prefix_path.sh
+/home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/environment/ament_prefix_path.dsv
+/home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/environment/path.sh
+/home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/environment/path.dsv
+/home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/local_setup.bash
+/home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/local_setup.sh
+/home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/local_setup.zsh
+/home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/local_setup.dsv
+/home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/package.dsv
+/home/rein/amr_control/amr_ws/install/amr_bringup/share/ament_index/resource_index/packages/amr_bringup
+/home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/cmake/amr_bringupConfig.cmake
+/home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/cmake/amr_bringupConfig-version.cmake
+/home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/package.xml

@@ -1,0 +1,20 @@
+[0.155s] Invoking command in '/home/rein/amr_control/amr_ws/build/amr_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/amr_ws/build/amr_bringup -- -j16 -l16
+[1.037s] Invoked command in '/home/rein/amr_control/amr_ws/build/amr_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/amr_ws/build/amr_bringup -- -j16 -l16
+[1.078s] Invoking command in '/home/rein/amr_control/amr_ws/build/amr_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/amr_ws/build/amr_bringup
+[1.211s] -- Install configuration: ""
+[1.212s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_bringup/share/ament_index/resource_index/package_run_dependencies/amr_bringup
+[1.212s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_bringup/share/ament_index/resource_index/parent_prefix_path/amr_bringup
+[1.212s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/environment/ament_prefix_path.sh
+[1.212s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/environment/ament_prefix_path.dsv
+[1.212s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/environment/path.sh
+[1.212s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/environment/path.dsv
+[1.212s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/local_setup.bash
+[1.212s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/local_setup.sh
+[1.213s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/local_setup.zsh
+[1.213s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/local_setup.dsv
+[1.213s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/package.dsv
+[1.213s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_bringup/share/ament_index/resource_index/packages/amr_bringup
+[1.213s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/cmake/amr_bringupConfig.cmake
+[1.213s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/cmake/amr_bringupConfig-version.cmake
+[1.213s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_bringup/share/amr_bringup/package.xml
+[1.608s] Invoked command in '/home/rein/amr_control/amr_ws/build/amr_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/amr_ws/build/amr_bringup

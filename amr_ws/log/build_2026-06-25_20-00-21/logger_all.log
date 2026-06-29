@@ -1,0 +1,220 @@
+[4.414s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'ros2_laser_scan_merger']
+[4.414s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['ros2_laser_scan_merger'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7f497bdd4e80>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f497bdd4040>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f497bdd4040>>)
+[12.085s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[12.085s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[12.086s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[12.086s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[12.086s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[12.086s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[12.086s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/rein/amr_control/amr_ws'
+[12.086s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[12.086s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[12.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[12.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[12.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[12.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[12.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[12.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[12.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[12.136s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[12.136s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[12.136s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[12.136s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[12.136s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[12.137s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[12.137s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[12.137s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[12.137s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[12.137s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[12.138s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[12.138s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[12.138s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[12.138s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[12.168s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[12.169s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[12.169s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[12.169s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[12.169s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[12.169s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[12.169s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[12.169s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[12.169s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[12.169s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[12.169s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[12.170s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[12.170s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[12.170s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[12.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr) by extensions ['ignore', 'ignore_ament_install']
+[12.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr) by extension 'ignore'
+[12.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr) ignored
+[12.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_bringup) by extensions ['ignore', 'ignore_ament_install']
+[12.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_bringup) by extension 'ignore'
+[12.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_bringup) by extension 'ignore_ament_install'
+[12.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_bringup) by extensions ['colcon_pkg']
+[12.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_bringup) by extension 'colcon_pkg'
+[12.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_bringup) by extensions ['colcon_meta']
+[12.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_bringup) by extension 'colcon_meta'
+[12.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_bringup) by extensions ['ros']
+[12.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_bringup) by extension 'ros'
+[12.236s] DEBUG:colcon.colcon_core.package_identification:Package 'src/amr_bringup' with type 'ros.ament_cmake' and name 'amr_bringup'
+[12.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_description) by extensions ['ignore', 'ignore_ament_install']
+[12.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_description) by extension 'ignore'
+[12.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_description) by extension 'ignore_ament_install'
+[12.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_description) by extensions ['colcon_pkg']
+[12.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_description) by extension 'colcon_pkg'
+[12.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_description) by extensions ['colcon_meta']
+[12.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_description) by extension 'colcon_meta'
+[12.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_description) by extensions ['ros']
+[12.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_description) by extension 'ros'
+[12.239s] DEBUG:colcon.colcon_core.package_identification:Package 'src/amr_description' with type 'ros.ament_cmake' and name 'amr_description'
+[12.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_hardware) by extensions ['ignore', 'ignore_ament_install']
+[12.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_hardware) by extension 'ignore'
+[12.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_hardware) by extension 'ignore_ament_install'
+[12.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_hardware) by extensions ['colcon_pkg']
+[12.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_hardware) by extension 'colcon_pkg'
+[12.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_hardware) by extensions ['colcon_meta']
+[12.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_hardware) by extension 'colcon_meta'
+[12.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_hardware) by extensions ['ros']
+[12.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_hardware) by extension 'ros'
+[12.243s] DEBUG:colcon.colcon_core.package_identification:Package 'src/amr_hardware' with type 'ros.ament_cmake' and name 'amr_hardware'
+[12.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_msgs) by extensions ['ignore', 'ignore_ament_install']
+[12.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_msgs) by extension 'ignore'
+[12.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_msgs) by extension 'ignore_ament_install'
+[12.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_msgs) by extensions ['colcon_pkg']
+[12.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_msgs) by extension 'colcon_pkg'
+[12.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_msgs) by extensions ['colcon_meta']
+[12.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_msgs) by extension 'colcon_meta'
+[12.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_msgs) by extensions ['ros']
+[12.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_msgs) by extension 'ros'
+[12.247s] DEBUG:colcon.colcon_core.package_identification:Package 'src/amr_msgs' with type 'ros.ament_cmake' and name 'amr_msgs'
+[12.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_navigation) by extensions ['ignore', 'ignore_ament_install']
+[12.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_navigation) by extension 'ignore'
+[12.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_navigation) by extension 'ignore_ament_install'
+[12.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_navigation) by extensions ['colcon_pkg']
+[12.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_navigation) by extension 'colcon_pkg'
+[12.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_navigation) by extensions ['colcon_meta']
+[12.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_navigation) by extension 'colcon_meta'
+[12.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_navigation) by extensions ['ros']
+[12.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_navigation) by extension 'ros'
+[12.277s] DEBUG:colcon.colcon_core.package_identification:Package 'src/amr_navigation' with type 'ros.ament_cmake' and name 'amr_navigation'
+[12.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_odom) by extensions ['ignore', 'ignore_ament_install']
+[12.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_odom) by extension 'ignore'
+[12.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_odom) by extension 'ignore_ament_install'
+[12.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_odom) by extensions ['colcon_pkg']
+[12.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_odom) by extension 'colcon_pkg'
+[12.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_odom) by extensions ['colcon_meta']
+[12.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_odom) by extension 'colcon_meta'
+[12.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_odom) by extensions ['ros']
+[12.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_odom) by extension 'ros'
+[12.296s] DEBUG:colcon.colcon_core.package_identification:Package 'src/amr_odom' with type 'ros.ament_python' and name 'amr_odom'
+[12.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_laser_scan_merger) by extensions ['ignore', 'ignore_ament_install']
+[12.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_laser_scan_merger) by extension 'ignore'
+[12.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_laser_scan_merger) by extension 'ignore_ament_install'
+[12.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_laser_scan_merger) by extensions ['colcon_pkg']
+[12.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_laser_scan_merger) by extension 'colcon_pkg'
+[12.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_laser_scan_merger) by extensions ['colcon_meta']
+[12.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_laser_scan_merger) by extension 'colcon_meta'
+[12.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_laser_scan_merger) by extensions ['ros']
+[12.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_laser_scan_merger) by extension 'ros'
+[12.301s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_laser_scan_merger' with type 'ros.ament_cmake' and name 'ros2_laser_scan_merger'
+[12.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['ignore', 'ignore_ament_install']
+[12.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'ignore'
+[12.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'ignore_ament_install'
+[12.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['colcon_pkg']
+[12.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'colcon_pkg'
+[12.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['colcon_meta']
+[12.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'colcon_meta'
+[12.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['ros']
+[12.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'ros'
+[12.319s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ydlidar_ros2_driver' with type 'ros.ament_cmake' and name 'ydlidar_ros2_driver'
+[12.320s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[12.320s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[12.320s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[12.320s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[12.320s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[12.593s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'amr_bringup' in 'src/amr_bringup'
+[12.593s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'amr_description' in 'src/amr_description'
+[12.593s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'amr_hardware' in 'src/amr_hardware'
+[12.593s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'amr_msgs' in 'src/amr_msgs'
+[12.593s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'amr_navigation' in 'src/amr_navigation'
+[12.593s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'amr_odom' in 'src/amr_odom'
+[12.593s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'ydlidar_ros2_driver' in 'src/ydlidar_ros2_driver'
+[12.594s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[12.594s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[12.613s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 418 installed packages in /opt/ros/humble
+[12.618s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[12.683s] Level 5:colcon.colcon_core.verb:set package 'ros2_laser_scan_merger' build argument 'cmake_args' from command line to 'None'
+[12.683s] Level 5:colcon.colcon_core.verb:set package 'ros2_laser_scan_merger' build argument 'cmake_target' from command line to 'None'
+[12.683s] Level 5:colcon.colcon_core.verb:set package 'ros2_laser_scan_merger' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[12.683s] Level 5:colcon.colcon_core.verb:set package 'ros2_laser_scan_merger' build argument 'cmake_clean_cache' from command line to 'False'
+[12.683s] Level 5:colcon.colcon_core.verb:set package 'ros2_laser_scan_merger' build argument 'cmake_clean_first' from command line to 'False'
+[12.683s] Level 5:colcon.colcon_core.verb:set package 'ros2_laser_scan_merger' build argument 'cmake_force_configure' from command line to 'False'
+[12.683s] Level 5:colcon.colcon_core.verb:set package 'ros2_laser_scan_merger' build argument 'ament_cmake_args' from command line to 'None'
+[12.683s] Level 5:colcon.colcon_core.verb:set package 'ros2_laser_scan_merger' build argument 'catkin_cmake_args' from command line to 'None'
+[12.683s] Level 5:colcon.colcon_core.verb:set package 'ros2_laser_scan_merger' build argument 'catkin_skip_building_tests' from command line to 'False'
+[12.683s] DEBUG:colcon.colcon_core.verb:Building package 'ros2_laser_scan_merger' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger', 'merge_install': False, 'path': '/home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger', 'symlink_install': False, 'test_result_base': None}
+[12.683s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[12.684s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[12.685s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger' with build type 'ament_cmake'
+[12.685s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rein/amr_control/amr_ws/src/ros2_laser_scan_merger'
+[12.713s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[12.713s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[12.713s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[12.857s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger -- -j16 -l16
+[15.461s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger -- -j16 -l16
+[15.496s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger
+[15.742s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_laser_scan_merger)
+[15.743s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/amr_ws/build/ros2_laser_scan_merger
+[15.890s] Level 1:colcon.colcon_core.environment:checking '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger' for CMake module files
+[15.891s] Level 1:colcon.colcon_core.environment:checking '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger' for CMake config files
+[15.892s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_laser_scan_merger', 'cmake_prefix_path')
+[15.893s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/hook/cmake_prefix_path.ps1'
+[15.899s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/hook/cmake_prefix_path.dsv'
+[15.928s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/hook/cmake_prefix_path.sh'
+[15.930s] Level 1:colcon.colcon_core.environment:checking '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/lib'
+[15.931s] Level 1:colcon.colcon_core.environment:checking '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/bin'
+[15.931s] Level 1:colcon.colcon_core.environment:checking '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/lib/pkgconfig/ros2_laser_scan_merger.pc'
+[15.931s] Level 1:colcon.colcon_core.environment:checking '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/lib/python3.10/site-packages'
+[15.932s] Level 1:colcon.colcon_core.environment:checking '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/bin'
+[15.933s] INFO:colcon.colcon_core.shell:Creating package script '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.ps1'
+[15.935s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.dsv'
+[15.936s] INFO:colcon.colcon_core.shell:Creating package script '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.sh'
+[15.938s] INFO:colcon.colcon_core.shell:Creating package script '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.bash'
+[15.949s] INFO:colcon.colcon_core.shell:Creating package script '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.zsh'
+[15.993s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/colcon-core/packages/ros2_laser_scan_merger)
+[15.995s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_laser_scan_merger)
+[15.996s] Level 1:colcon.colcon_core.environment:checking '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger' for CMake module files
+[15.997s] Level 1:colcon.colcon_core.environment:checking '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger' for CMake config files
+[15.998s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_laser_scan_merger', 'cmake_prefix_path')
+[15.998s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/hook/cmake_prefix_path.ps1'
+[15.999s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/hook/cmake_prefix_path.dsv'
+[16.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/hook/cmake_prefix_path.sh'
+[16.001s] Level 1:colcon.colcon_core.environment:checking '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/lib'
+[16.001s] Level 1:colcon.colcon_core.environment:checking '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/bin'
+[16.002s] Level 1:colcon.colcon_core.environment:checking '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/lib/pkgconfig/ros2_laser_scan_merger.pc'
+[16.002s] Level 1:colcon.colcon_core.environment:checking '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/lib/python3.10/site-packages'
+[16.003s] Level 1:colcon.colcon_core.environment:checking '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/bin'
+[16.003s] INFO:colcon.colcon_core.shell:Creating package script '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.ps1'
+[16.004s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.dsv'
+[16.005s] INFO:colcon.colcon_core.shell:Creating package script '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.sh'
+[16.006s] INFO:colcon.colcon_core.shell:Creating package script '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.bash'
+[16.007s] INFO:colcon.colcon_core.shell:Creating package script '/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/ros2_laser_scan_merger/package.zsh'
+[16.008s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rein/amr_control/amr_ws/install/ros2_laser_scan_merger/share/colcon-core/packages/ros2_laser_scan_merger)
+[16.010s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[16.010s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[16.010s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[16.010s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[16.068s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[16.068s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[16.068s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[16.103s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[16.104s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rein/amr_control/amr_ws/install/local_setup.ps1'
+[16.106s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rein/amr_control/amr_ws/install/_local_setup_util_ps1.py'
+[16.137s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rein/amr_control/amr_ws/install/setup.ps1'
+[16.159s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rein/amr_control/amr_ws/install/local_setup.sh'
+[16.161s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rein/amr_control/amr_ws/install/_local_setup_util_sh.py'
+[16.162s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rein/amr_control/amr_ws/install/setup.sh'
+[16.165s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rein/amr_control/amr_ws/install/local_setup.bash'
+[16.166s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rein/amr_control/amr_ws/install/setup.bash'
+[16.168s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rein/amr_control/amr_ws/install/local_setup.zsh'
+[16.170s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rein/amr_control/amr_ws/install/setup.zsh'

@@ -1,0 +1,21 @@
+[15.110s] Invoking command in '/home/rein/amr_control/amr_ws/src/amr_odom': PYTHONPATH=/home/rein/amr_control/build/amr_odom/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rein/amr_control/install/amr_odom/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/amr_odom build --build-base /home/rein/amr_control/build/amr_odom/build install --record /home/rein/amr_control/build/amr_odom/install.log --single-version-externally-managed install_data
+[15.435s] running egg_info
+[15.435s] writing ../../../build/amr_odom/amr_odom.egg-info/PKG-INFO
+[15.447s] writing dependency_links to ../../../build/amr_odom/amr_odom.egg-info/dependency_links.txt
+[15.448s] writing entry points to ../../../build/amr_odom/amr_odom.egg-info/entry_points.txt
+[15.448s] writing requirements to ../../../build/amr_odom/amr_odom.egg-info/requires.txt
+[15.448s] writing top-level names to ../../../build/amr_odom/amr_odom.egg-info/top_level.txt
+[15.452s] reading manifest file '../../../build/amr_odom/amr_odom.egg-info/SOURCES.txt'
+[15.466s] writing manifest file '../../../build/amr_odom/amr_odom.egg-info/SOURCES.txt'
+[15.466s] running build
+[15.467s] running build_py
+[15.498s] running install
+[15.499s] running install_lib
+[15.511s] running install_data
+[15.537s] running install_egg_info
+[15.540s] removing '/home/rein/amr_control/install/amr_odom/lib/python3.10/site-packages/amr_odom-0.0.0-py3.10.egg-info' (and everything under it)
+[15.540s] Copying ../../../build/amr_odom/amr_odom.egg-info to /home/rein/amr_control/install/amr_odom/lib/python3.10/site-packages/amr_odom-0.0.0-py3.10.egg-info
+[15.568s] running install_scripts
+[15.594s] Installing zlac_odom_node script to /home/rein/amr_control/install/amr_odom/lib/amr_odom
+[15.595s] writing list of installed files to '/home/rein/amr_control/build/amr_odom/install.log'
+[15.636s] Invoked command in '/home/rein/amr_control/amr_ws/src/amr_odom' returned '0': PYTHONPATH=/home/rein/amr_control/build/amr_odom/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rein/amr_control/install/amr_odom/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/amr_odom build --build-base /home/rein/amr_control/build/amr_odom/build install --record /home/rein/amr_control/build/amr_odom/install.log --single-version-externally-managed install_data

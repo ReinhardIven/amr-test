@@ -1,0 +1,44 @@
+import LaunchDescription
+from launch.actions import ExecuteProcess, IncludeLaunchDescription
+from launch.launch_description_sources import PythonLaunchDescriptionSource
+from launch_ros.actions import Node
+from ament_index_python.packages import get_package_share_directory
+
+def generate_launch_description():
+    pkg = get_package_share_directory('amr_robot')
+    urdf_file = os.path.join(pkg, 'urdf', 'Assembly_Autonomous Mobile Robot v2.urdf')
+    
+    with open(urdf_file, 'r') as f:
+        robot_desc = f.read()
+
+    return LaunchDescription([
+        # Launch Gazebo
+        ExecuteProcess(
+            cmd=['gazebo', '--verbose', '-s', 
+                 'libgazebo_ros_factory.so'],
+            output='screen'
+        ),
+
+        # Robot State Publisher
+        Node(
+            package='robot_state_publisher',
+            executable='robot_state_publisher',
+            parameters=[{'robot_description': robot_desc,
+                        'use_sim_time': True}],
+            output='screen'
+        ),
+
+        # Spawn Robot di Gazebo
+        Node(
+            package='gazebo_ros',
+            executable='spawn_entity.py',
+            arguments=[
+                '-topic', 'robot_description',
+                '-entity', 'amr_robot',
+                '-x', '0',
+                '-y', '0',
+                '-z', '0.1'
+            ],
+            output='screen'
+        ),
+    ])

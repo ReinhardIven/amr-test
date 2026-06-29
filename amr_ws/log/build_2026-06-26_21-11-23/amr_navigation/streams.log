@@ -1,0 +1,24 @@
+[0.349s] Invoking command in '/home/rein/amr_control/amr_ws/build/amr_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/amr_ws/build/amr_navigation -- -j16 -l16
+[2.342s] Invoked command in '/home/rein/amr_control/amr_ws/build/amr_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/amr_ws/build/amr_navigation -- -j16 -l16
+[2.365s] Invoking command in '/home/rein/amr_control/amr_ws/build/amr_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/amr_ws/build/amr_navigation
+[2.387s] -- Install configuration: ""
+[2.387s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/launch
+[2.388s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/launch/amr_nav2.launch.py
+[2.388s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/config
+[2.388s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/config/nav2_params.yaml
+[2.388s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_navigation/share/ament_index/resource_index/package_run_dependencies/amr_navigation
+[2.405s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_navigation/share/ament_index/resource_index/parent_prefix_path/amr_navigation
+[2.405s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/environment/ament_prefix_path.sh
+[2.405s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/environment/ament_prefix_path.dsv
+[2.405s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/environment/path.sh
+[2.406s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/environment/path.dsv
+[2.406s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/local_setup.bash
+[2.406s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/local_setup.sh
+[2.406s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/local_setup.zsh
+[2.406s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/local_setup.dsv
+[2.406s] -- Installing: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/package.dsv
+[2.431s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_navigation/share/ament_index/resource_index/packages/amr_navigation
+[2.432s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/cmake/amr_navigationConfig.cmake
+[2.432s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/cmake/amr_navigationConfig-version.cmake
+[2.432s] -- Up-to-date: /home/rein/amr_control/amr_ws/install/amr_navigation/share/amr_navigation/package.xml
+[2.438s] Invoked command in '/home/rein/amr_control/amr_ws/build/amr_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/amr_ws/build/amr_navigation

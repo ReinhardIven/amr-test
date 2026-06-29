@@ -1,0 +1,6 @@
+Invoking command in '/home/rein/amr_control/amr_ws/build/amr_hardware': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rein/amr_control/amr_ws/src/amr_hardware -DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/amr_ws/install/amr_hardware
+Invoked command in '/home/rein/amr_control/amr_ws/build/amr_hardware' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rein/amr_control/amr_ws/src/amr_hardware -DCMAKE_INSTALL_PREFIX=/home/rein/amr_control/amr_ws/install/amr_hardware
+Invoking command in '/home/rein/amr_control/amr_ws/build/amr_hardware': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/amr_ws/build/amr_hardware -- -j16 -l16
+Invoked command in '/home/rein/amr_control/amr_ws/build/amr_hardware' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rein/amr_control/amr_ws/build/amr_hardware -- -j16 -l16
+Invoking command in '/home/rein/amr_control/amr_ws/build/amr_hardware': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/amr_ws/build/amr_hardware
+Invoked command in '/home/rein/amr_control/amr_ws/build/amr_hardware' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rein/amr_control/amr_ws/build/amr_hardware

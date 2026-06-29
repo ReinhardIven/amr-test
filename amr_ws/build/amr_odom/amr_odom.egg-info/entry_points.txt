@@ -1,0 +1,3 @@
+[console_scripts]
+zlac_odom_node = amr_odom.zlac_odom_node:main
+

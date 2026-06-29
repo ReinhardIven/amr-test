@@ -1,0 +1,19 @@
+digraph G {
+"base_link" -> "caster_fl_link"[label=" Broadcaster: default_authority\nAverage rate: 10.2\nBuffer length: 5.0\nMost recent transform: 1780882748.469328\nOldest transform: 1780882743.469199\n"];
+"odom" -> "base_link"[label=" Broadcaster: default_authority\nAverage rate: 30.201\nBuffer length: 4.04\nMost recent transform: 1780882748.467059\nOldest transform: 1780882744.427412\n"];
+"base_link" -> "caster_fr_link"[label=" Broadcaster: default_authority\nAverage rate: 10.2\nBuffer length: 5.0\nMost recent transform: 1780882748.469328\nOldest transform: 1780882743.469199\n"];
+"rocker_left_link" -> "caster_rl_link"[label=" Broadcaster: default_authority\nAverage rate: 10.2\nBuffer length: 5.0\nMost recent transform: 1780882748.469328\nOldest transform: 1780882743.469199\n"];
+"base_link" -> "rocker_left_link"[label=" Broadcaster: default_authority\nAverage rate: 10.2\nBuffer length: 5.0\nMost recent transform: 1780882748.469328\nOldest transform: 1780882743.469199\n"];
+"rocker_right_link" -> "caster_rr_link"[label=" Broadcaster: default_authority\nAverage rate: 10.2\nBuffer length: 5.0\nMost recent transform: 1780882748.469328\nOldest transform: 1780882743.469199\n"];
+"base_link" -> "rocker_right_link"[label=" Broadcaster: default_authority\nAverage rate: 10.2\nBuffer length: 5.0\nMost recent transform: 1780882748.469328\nOldest transform: 1780882743.469199\n"];
+"rocker_left_link" -> "left_wheel_link"[label=" Broadcaster: default_authority\nAverage rate: 10.2\nBuffer length: 5.0\nMost recent transform: 1780882748.469328\nOldest transform: 1780882743.469199\n"];
+"rocker_right_link" -> "right_wheel_link"[label=" Broadcaster: default_authority\nAverage rate: 10.2\nBuffer length: 5.0\nMost recent transform: 1780882748.469328\nOldest transform: 1780882743.469199\n"];
+"base_link" -> "lidar_front_right_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "lidar_rear_left_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"map" -> "odom"[label=" Broadcaster: default_authority\nAverage rate: 10.22\nBuffer length: 4.012\nMost recent transform: 1780882748.397677\nOldest transform: 1780882744.38597\n"];
+"base_link" -> "imu_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1780882748.6562557"[ shape=plaintext ] ;
+}->"map";
+}
