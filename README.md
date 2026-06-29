@@ -33,13 +33,6 @@ source install/setup.bash
 # 3. Jalankan Nav2
 ros2 launch amr_navigation amr_nav2.launch.py map:=/home/rein/amr_control/peta_ruangan_baru.yaml
 
-
-
 ### NAV 2 RVIZ 
 rviz2 -d ~/amr_control/nav2.rviz
 
-
-
-### Copy Folder 
-cp -r ~/Documents/urdf_file ~/AMR_ws/src/amr_robot
-means the source  ~/Documents/urdf_file the files is copy into ~/AMR_ws/src/amr_robot
